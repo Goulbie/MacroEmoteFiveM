@@ -1,0 +1,1543 @@
+﻿,Nom de l'animation,Commande,Description,Catégorie
+,COLÈRE,/mood Angry,Expression faciale : COLÈRE,Expressions
+,BRÛLANT,/mood Burning,Expression faciale : BRÛLANT,Expressions
+,MORT,/mood Dead,Expression faciale : MORT,Expressions
+,IVRE,/mood Drunk,Expression faciale : IVRE,Expressions
+,BÊTE,/mood Dumb,Expression faciale : BÊTE,Expressions
+,ÉLECTROCUTÉ,/mood Electrocuted,Expression faciale : ÉLECTROCUTÉ,Expressions
+,EXCITÉ,/mood Excited,Expression faciale : EXCITÉ,Expressions
+,FRUSTRÉ,/mood Frustrated,Expression faciale : FRUSTRÉ,Expressions
+,GRINCHEUX,/mood Grumpy,Expression faciale : GRINCHEUX,Expressions
+,GRINCHEUX2,/mood Grumpy2,Expression faciale : GRINCHEUX2,Expressions
+,GRINCHEUX3,/mood Grumpy3,Expression faciale : GRINCHEUX3,Expressions
+,JOYEUX,/mood Happy,Expression faciale : JOYEUX,Expressions
+,DÉFONCÉ,/mood High,Expression faciale : DÉFONCÉ,Expressions
+,BLESSÉ,/mood Injured,Expression faciale : BLESSÉ,Expressions
+,JOYEUX,/mood Joyful,Expression faciale : JOYEUX,Expressions
+,JOYEUX2,/mood Joyful2,Expression faciale : JOYEUX2,Expressions
+,BOUCHE BÉE,/mood Mouthbreather,Expression faciale : BOUCHE BÉE,Expressions
+,BOUCHE BÉE2,/mood Mouthbreather2,Expression faciale : BOUCHE BÉE2,Expressions
+,SANS CLIGNER,/mood Neverblink,Expression faciale : SANS CLIGNER,Expressions
+,BORGNE,/mood Oneeye,Expression faciale : BORGNE,Expressions
+,MANIGANCE,/mood Scheme,Expression faciale : MANIGANCE,Expressions
+,CHOQUÉ,/mood Shocked,Expression faciale : CHOQUÉ,Expressions
+,CHOQUÉ2,/mood Shocked2,Expression faciale : CHOQUÉ2,Expressions
+,DORMIR,/mood Sleeping,Expression faciale : DORMIR,Expressions
+,DORMIR2,/mood Sleeping2,Expression faciale : DORMIR2,Expressions
+,DORMIR3,/mood Sleeping3,Expression faciale : DORMIR3,Expressions
+,SUFFISANT,/mood Smug,Expression faciale : SUFFISANT,Expressions
+,SUFFISANT2,/mood Smug2,Expression faciale : SUFFISANT2,Expressions
+,SPÉCULATIF,/mood Speculative,Expression faciale : SPÉCULATIF,Expressions
+,STRESSÉ,/mood Stressed,Expression faciale : STRESSÉ,Expressions
+,SUGGESTIF,/mood Suggestive,Expression faciale : SUGGESTIF,Expressions
+,PARLER,/mood Talking,Expression faciale : PARLER,Expressions
+,TIC,/mood Twitch,Expression faciale : TIC,Expressions
+,BOUDER,/mood Sulking,Expression faciale : BOUDER,Expressions
+,BIZARRE,/mood Weird,Expression faciale : BIZARRE,Expressions
+,BIZARRE2,/mood Weird2,Expression faciale : BIZARRE2,Expressions
+,BIZARRE3,/mood Weird3,Expression faciale : BIZARRE3,Expressions
+,ALIEN,/walk Alien,Style de marche : ALIEN,Postures
+,BLINDÉ,/walk Armored,Style de marche : BLINDÉ,Postures
+,ARROGANT,/walk Arrogant,Style de marche : ARROGANT,Postures
+,ROBUSTE,/walk Butch,Style de marche : ROBUSTE,Postures
+,ROBUSTE2,/walk Butch2,Style de marche : ROBUSTE2,Postures
+,ROBUSTE3,/walk Butch3,Style de marche : ROBUSTE3,Postures
+,BIGFOOT,/walk Bigfoot,Style de marche : BIGFOOT,Postures
+,ÉMÉCHÉ,/walk Buzzed,Style de marche : ÉMÉCHÉ,Postures
+,COURAGEUX,/walk Brave,Style de marche : COURAGEUX,Postures
+,COURAGEUX2,/walk Brave2,Style de marche : COURAGEUX2,Postures
+,COURAGEUX3,/walk Brave3,Style de marche : COURAGEUX3,Postures
+,CASEY,/walk Casey,Style de marche : CASEY,Postures
+,DÉCONTRACTÉ,/walk Casual,Style de marche : DÉCONTRACTÉ,Postures
+,DÉCONTRACTÉ2,/walk Casual2,Style de marche : DÉCONTRACTÉ2,Postures
+,DÉCONTRACTÉ3,/walk Casual3,Style de marche : DÉCONTRACTÉ3,Postures
+,DÉCONTRACTÉ4,/walk Casual4,Style de marche : DÉCONTRACTÉ4,Postures
+,DÉCONTRACTÉ5,/walk Casual5,Style de marche : DÉCONTRACTÉ5,Postures
+,DÉCONTRACTÉ6,/walk Casual6,Style de marche : DÉCONTRACTÉ6,Postures
+,MANIÉRÉ,/walk Chichi,Style de marche : MANIÉRÉ,Postures
+,CONFIANT,/walk Confident,Style de marche : CONFIANT,Postures
+,POLICIER,/walk Cop,Style de marche : POLICIER,Postures
+,POLICIER2,/walk Cop2,Style de marche : POLICIER2,Postures
+,POLICIER3,/walk Cop3,Style de marche : POLICIER3,Postures
+,LÂCHE,/walk Coward,Style de marche : LÂCHE,Postures
+,HOMME ENROBÉ,/walk Chubbymale,Style de marche : HOMME ENROBÉ,Postures
+,FEMME ENROBÉE,/walk Chubbyfemale,Style de marche : FEMME ENROBÉE,Postures
+,DAVE,/walk Dave,Style de marche : DAVE,Postures
+,FEMME PAR DÉFAUT,/walk Defaultfemale,Style de marche : FEMME PAR DÉFAUT,Postures
+,HOMME PAR DÉFAUT,/walk Defaultmale,Style de marche : HOMME PAR DÉFAUT,Postures
+,DÉPRIMÉ,/walk Depressed,Style de marche : DÉPRIMÉ,Postures
+,DÉPRIMÉ2,/walk Depressed2,Style de marche : DÉPRIMÉ2,Postures
+,DÉPRIMÉ3,/walk Depressed3,Style de marche : DÉPRIMÉ3,Postures
+,DÉPRIMÉ4,/walk Depressed4,Style de marche : DÉPRIMÉ4,Postures
+,DREYFUSS,/walk Dreyfuss,Style de marche : DREYFUSS,Postures
+,IVRE,/walk Drunk,Style de marche : IVRE,Postures
+,IVRE2,/walk Drunk2,Style de marche : IVRE2,Postures
+,IVRE3,/walk Drunk3,Style de marche : IVRE3,Postures
+,IVRE4,/walk Drunk4,Style de marche : IVRE4,Postures
+,IVRE5,/walk Drunk5,Style de marche : IVRE5,Postures
+,IVRE6,/walk Drunk6,Style de marche : IVRE6,Postures
+,GROS,/walk Fat,Style de marche : GROS,Postures
+,GROS2,/walk Fat2,Style de marche : GROS2,Postures
+,GROS3,/walk Fat3,Style de marche : GROS3,Postures
+,GROS4,/walk Fat4,Style de marche : GROS4,Postures
+,FÉMININ,/walk Femme,Style de marche : FÉMININ,Postures
+,FÉMININ2,/walk Femme2,Style de marche : FÉMININ2,Postures
+,POMPIER,/walk Fire,Style de marche : POMPIER,Postures
+,POMPIER2,/walk Fire2,Style de marche : POMPIER2,Postures
+,POMPIER3,/walk Fire3,Style de marche : POMPIER3,Postures
+,FUIR,/walk Flee,Style de marche : FUIR,Postures
+,FUIR2,/walk Flee2,Style de marche : FUIR2,Postures
+,FUIR3,/walk Flee3,Style de marche : FUIR3,Postures
+,FUIR4,/walk Flee4,Style de marche : FUIR4,Postures
+,FUIR5,/walk Flee5,Style de marche : FUIR5,Postures
+,FLOYD,/walk Floyd,Style de marche : FLOYD,Postures
+,FRANKLIN,/walk Franklin,Style de marche : FRANKLIN,Postures
+,GANGSTER,/walk Gangster,Style de marche : GANGSTER,Postures
+,Gangsterb,/walk Gangsterb,Style de marche : Gangsterb,Postures
+,Gangsterc,/walk Gangsterc,Style de marche : Gangsterc,Postures
+,Gangsterd,/walk Gangsterd,Style de marche : Gangsterd,Postures
+,Gangstere,/walk Gangstere,Style de marche : Gangstere,Postures
+,Gangsterf,/walk Gangsterf,Style de marche : Gangsterf,Postures
+,Gangsterg,/walk Gangsterg,Style de marche : Gangsterg,Postures
+,Gangsterh,/walk Gangsterh,Style de marche : Gangsterh,Postures
+,Gangsteri,/walk Gangsteri,Style de marche : Gangsteri,Postures
+,Gangsterj,/walk Gangsterj,Style de marche : Gangsterj,Postures
+,Gangsterk,/walk Gangsterk,Style de marche : Gangsterk,Postures
+,Gangsterl,/walk Gangsterl,Style de marche : Gangsterl,Postures
+,Gangsterm,/walk Gangsterm,Style de marche : Gangsterm,Postures
+,Gangstern,/walk Gangstern,Style de marche : Gangstern,Postures
+,GÉNÉRIQUE,/walk Generic,Style de marche : GÉNÉRIQUE,Postures
+,GÉNÉRIQUE2,/walk Generic2,Style de marche : GÉNÉRIQUE2,Postures
+,RYTHMÉ,/walk Grooving,Style de marche : RYTHMÉ,Postures
+,RYTHMÉ2,/walk Grooving2,Style de marche : RYTHMÉ2,Postures
+,GARDE,/walk Guard,Style de marche : GARDE,Postures
+,MENOTTÉ,/walk Handcuffs,Style de marche : MENOTTÉ,Postures
+,TALONS,/walk Heels,Style de marche : TALONS,Postures
+,TALONS2,/walk Heels2,Style de marche : TALONS2,Postures
+,RANDONNÉE,/walk Hiking,Style de marche : RANDONNÉE,Postures
+,RANDONNÉE2,/walk Hiking2,Style de marche : RANDONNÉE2,Postures
+,HIPSTER,/walk Hipster,Style de marche : HIPSTER,Postures
+,SDF,/walk Hobo,Style de marche : SDF,Postures
+,SDF2,/walk Hobo2,Style de marche : SDF2,Postures
+,PRESSÉ,/walk Hurry,Style de marche : PRESSÉ,Postures
+,PRESSÉ2,/walk Hurry2,Style de marche : PRESSÉ2,Postures
+,PRESSÉ3,/walk Hurry3,Style de marche : PRESSÉ3,Postures
+,PRESSÉ4,/walk Hurry4,Style de marche : PRESSÉ4,Postures
+,PRESSÉ5,/walk Hurry5,Style de marche : PRESSÉ5,Postures
+,BLESSÉ,/walk Injured,Style de marche : BLESSÉ,Postures
+,BLESSÉ2,/walk Injured2,Style de marche : BLESSÉ2,Postures
+,INTIMIDATION,/walk Intimidation,Style de marche : INTIMIDATION,Postures
+,INTIMIDATION2,/walk Intimidation2,Style de marche : INTIMIDATION2,Postures
+,INTIMIDATION3,/walk Intimidation3,Style de marche : INTIMIDATION3,Postures
+,CONCIERGE,/walk Janitor,Style de marche : CONCIERGE,Postures
+,CONCIERGE2,/walk Janitor2,Style de marche : CONCIERGE2,Postures
+,JIMMY,/walk Jimmy,Style de marche : JIMMY,Postures
+,JOGGING,/walk Jog,Style de marche : JOGGING,Postures
+,LAMAR,/walk Lamar,Style de marche : LAMAR,Postures
+,LAMAR2,/walk Lamar2,Style de marche : LAMAR2,Postures
+,LESTER,/walk Lester,Style de marche : LESTER,Postures
+,LESTER2,/walk Lester2,Style de marche : LESTER2,Postures
+,SÉDUCTRICE,/walk Maneater,Style de marche : SÉDUCTRICE,Postures
+,MICHAEL,/walk Michael,Style de marche : MICHAEL,Postures
+,RICHE,/walk Money,Style de marche : RICHE,Postures
+,MUSCLÉ,/walk Muscle,Style de marche : MUSCLÉ,Postures
+,NERVEUX,/walk Nervous,Style de marche : NERVEUX,Postures
+,PATRICIA,/walk Patricia,Style de marche : PATRICIA,Postures
+,SECOURISTE,/walk Paramedic,Style de marche : SECOURISTE,Postures
+,CHIC,/walk Posh,Style de marche : CHIC,Postures
+,CHIC2,/walk Posh2,Style de marche : CHIC2,Postures
+,RAPIDE,/walk Quick,Style de marche : RAPIDE,Postures
+,RON,/walk Ron,Style de marche : RON,Postures
+,COUREUR,/walk Runner,Style de marche : COUREUR,Postures
+,TRISTE,/walk Sad,Style de marche : TRISTE,Postures
+,TRISTE2,/walk Sad2,Style de marche : TRISTE2,Postures
+,TRISTE3,/walk Sad3,Style de marche : TRISTE3,Postures
+,TRISTE4,/walk Sad4,Style de marche : TRISTE4,Postures
+,TRISTE5,/walk Sad5,Style de marche : TRISTE5,Postures
+,INSOLENT,/walk Sassy,Style de marche : INSOLENT,Postures
+,INSOLENT2,/walk Sassy2,Style de marche : INSOLENT2,Postures
+,EFFRAYÉ,/walk Scared,Style de marche : EFFRAYÉ,Postures
+,SEXY,/walk Sexy,Style de marche : SEXY,Postures
+,LOUCHE,/walk Shady,Style de marche : LOUCHE,Postures
+,LENT,/walk Slow,Style de marche : LENT,Postures
+,STRIP-TEASEUR,/walk Stripper,Style de marche : STRIP-TEASEUR,Postures
+,FRIMEUR,/walk Swagger,Style de marche : FRIMEUR,Postures
+,FRIMEUR2,/walk Swagger2,Style de marche : FRIMEUR2,Postures
+,TENDU,/walk Tense,Style de marche : TENDU,Postures
+,ROBUSTE,/walk Tough,Style de marche : ROBUSTE,Postures
+,ROBUSTE2,/walk Tough2,Style de marche : ROBUSTE2,Postures
+,CEINTURE D'OUTILS,/walk Toolbelt,Style de marche : CEINTURE D'OUTILS,Postures
+,CEINTURE D'OUTILS2,/walk Toolbelt2,Style de marche : CEINTURE D'OUTILS2,Postures
+,ÉBOUEUR,/walk Trash,Style de marche : ÉBOUEUR,Postures
+,ÉBOUEUR2,/walk Trash2,Style de marche : ÉBOUEUR2,Postures
+,TRACEY,/walk Tracey,Style de marche : TRACEY,Postures
+,TREVOR,/walk Trevor,Style de marche : TREVOR,Postures
+,TRÈS LENT,/walk Veryslow,Style de marche : TRÈS LENT,Postures
+,LARGE,/walk Wide,Style de marche : LARGE,Postures
+,ZOMBIE,/walk Zombie,Style de marche : ZOMBIE,Postures
+,POIGNÉE DE MAIN,/nearby handshake,Animation partagée : POIGNÉE DE MAIN,Emotes Partagees
+,POIGNÉE DE MAIN 2,/nearby handshake2,Animation partagée : POIGNÉE DE MAIN 2,Emotes Partagees
+,CÂLIN,/nearby hug,Animation partagée : CÂLIN,Emotes Partagees
+,CÂLIN 2,/nearby hug2,Animation partagée : CÂLIN 2,Emotes Partagees
+,CÂLIN Romantic 1,/nearby hugr,Animation partagée : CÂLIN Romantic 1,Emotes Partagees
+,CÂLIN Romantic 2,/nearby hugr2,Animation partagée : CÂLIN Romantic 2,Emotes Partagees
+,Bro,/nearby bro,Animation partagée : Bro,Emotes Partagees
+,Bro 2,/nearby bro2,Animation partagée : Bro 2,Emotes Partagees
+,Give,/nearby give,Animation partagée : Give,Emotes Partagees
+,Give 2,/nearby give2,Animation partagée : Give 2,Emotes Partagees
+,Baseball,/nearby baseball,Animation partagée : Baseball,Emotes Partagees
+,Baseball Throw,/nearby baseballthrow,Animation partagée : Baseball Throw,Emotes Partagees
+,Stick Up,/nearby stickup,Animation partagée : Stick Up,Emotes Partagees
+,Stickup EFFRAYÉ,/nearby stickupscared,Animation partagée : Stickup EFFRAYÉ,Emotes Partagees
+,Punch,/nearby punch,Animation partagée : Punch,Emotes Partagees
+,Punched,/nearby punched,Animation partagée : Punched,Emotes Partagees
+,Headbutt,/nearby headbutt,Animation partagée : Headbutt,Emotes Partagees
+,Headbutted,/nearby headbutted,Animation partagée : Headbutted,Emotes Partagees
+,GIFLE 2,/nearby slap2,Animation partagée : GIFLE 2,Emotes Partagees
+,GIFLE,/nearby slap,Animation partagée : GIFLE,Emotes Partagees
+,Slapped,/nearby slapped,Animation partagée : Slapped,Emotes Partagees
+,Slapped 2,/nearby slapped2,Animation partagée : Slapped 2,Emotes Partagees
+,Carry,/nearby carry,Animation partagée : Carry,Emotes Partagees
+,Be carried,/nearby carry2,Animation partagée : Be carried,Emotes Partagees
+,Carry 2,/nearby carry3,Animation partagée : Carry 2,Emotes Partagees
+,Be carried 2,/nearby carry4,Animation partagée : Be carried 2,Emotes Partagees
+,Carry Me Cute,/nearby carrymecute,Animation partagée : Carry Me Cute,Emotes Partagees
+,Carry Me Cute 2,/nearby carrymecute2,Animation partagée : Carry Me Cute 2,Emotes Partagees
+,Carry Me Cute 3,/nearby carrycmg,Animation partagée : Carry Me Cute 3,Emotes Partagees
+,Carry Me Cute 4,/nearby carrycmg2,Animation partagée : Carry Me Cute 4,Emotes Partagees
+,Best Friends 1,/nearby bestfriends,Animation partagée : Best Friends 1,Emotes Partagees
+,Best Friends 2,/nearby bestfriends2,Animation partagée : Best Friends 2,Emotes Partagees
+,BFF Pose,/nearby bff,Animation partagée : BFF Pose,Emotes Partagees
+,BFF Pose 2,/nearby bffb,Animation partagée : BFF Pose 2,Emotes Partagees
+,S'ASSEOIR AVEC Me,/nearby sitwithmepose,Animation partagée : S'ASSEOIR AVEC Me,Emotes Partagees
+,S'ASSEOIR AVEC Me Please?,/nearby sitwithmepose2,Animation partagée : S'ASSEOIR AVEC Me Please?,Emotes Partagees
+,CÂLIN Pose,/nearby hugpose,Animation partagée : CÂLIN Pose,Emotes Partagees
+,CÂLIN Pose AVEC Me?,/nearby hugpose2,Animation partagée : CÂLIN Pose AVEC Me?,Emotes Partagees
+,CÂLIN Pose Tippy Toes,/nearby hugtip,Animation partagée : CÂLIN Pose Tippy Toes,Emotes Partagees
+,CÂLIN Pose Tippy Toes 2,/nearby hugtip2,Animation partagée : CÂLIN Pose Tippy Toes 2,Emotes Partagees
+,Cute Pic Pose,/nearby cutepicpose,Animation partagée : Cute Pic Pose,Emotes Partagees
+,Cute Pic Pose 2,/nearby cutepicpose2,Animation partagée : Cute Pic Pose 2,Emotes Partagees
+,Couple Heart Hands,/nearby couplehhands,Animation partagée : Couple Heart Hands,Emotes Partagees
+,Couple Heart Hands 2,/nearby couplehhands2,Animation partagée : Couple Heart Hands 2,Emotes Partagees
+,Couple Wedding Pose 1A,/nearby couplewed1a,Animation partagée : Couple Wedding Pose 1A,Emotes Partagees
+,Couple Wedding Pose 1B,/nearby couplewed1b,Animation partagée : Couple Wedding Pose 1B,Emotes Partagees
+,Couple Wedding Pose 2A,/nearby couplewed2a,Animation partagée : Couple Wedding Pose 2A,Emotes Partagees
+,Couple Wedding Pose 2B,/nearby couplewed2b,Animation partagée : Couple Wedding Pose 2B,Emotes Partagees
+,Lift Me,/nearby liftme,Animation partagée : Lift Me,Emotes Partagees
+,Lift Me 2,/nearby liftme2,Animation partagée : Lift Me 2,Emotes Partagees
+,Lift Me 3,/nearby liftme3,Animation partagée : Lift Me 3,Emotes Partagees
+,Lift Me 4,/nearby liftme4,Animation partagée : Lift Me 4,Emotes Partagees
+,Lift Me 5,/nearby liftme5,Animation partagée : Lift Me 5,Emotes Partagees
+,Lift Me 6,/nearby liftme6,Animation partagée : Lift Me 6,Emotes Partagees
+,Carry PETIT CHIEN,/nearby csdog,Animation partagée : Carry PETIT CHIEN,Emotes Partagees
+,PETIT CHIEN Carried,/nearby csdog2,Animation partagée : PETIT CHIEN Carried,Emotes Partagees
+,Carry PETIT CHIEN 2,/nearby csdog3,Animation partagée : Carry PETIT CHIEN 2,Emotes Partagees
+,PETIT CHIEN Carried 2,/nearby csdog4,Animation partagée : PETIT CHIEN Carried 2,Emotes Partagees
+,Carry CHAT,/nearby ccat,Animation partagée : Carry CHAT,Emotes Partagees
+,Be Carried - CHAT,/nearby ccat2,Animation partagée : Be Carried - CHAT,Emotes Partagees
+,Carry GRAND CHIEN,/nearby cbdog,Animation partagée : Carry GRAND CHIEN,Emotes Partagees
+,GRAND CHIEN Carried,/nearby cbdog2,Animation partagée : GRAND CHIEN Carried,Emotes Partagees
+,Offer Piggy Back,/nearby pback,Animation partagée : Offer Piggy Back,Emotes Partagees
+,Be Piggy Backed,/nearby pback2,Animation partagée : Be Piggy Backed,Emotes Partagees
+,Give CPR,/nearby cprs,Animation partagée : Give CPR,Emotes Partagees
+,Get CPR,/nearby cprs2,Animation partagée : Get CPR,Emotes Partagees
+,Give CPR 2,/nearby cprs3,Animation partagée : Give CPR 2,Emotes Partagees
+,Get CPR 2,/nearby cprs4,Animation partagée : Get CPR 2,Emotes Partagees
+,Take hostage,/nearby hostage,Animation partagée : Take hostage,Emotes Partagees
+,Be hostage,/nearby hostage2,Animation partagée : Be hostage,Emotes Partagees
+,CHERCHER,/nearby search,Animation partagée : CHERCHER,Emotes Partagees
+,Be searched,/nearby search2,Animation partagée : Be searched,Emotes Partagees
+,Follow A (Front),/nearby followa,Animation partagée : Follow A (Front),Emotes Partagees
+,Follow B (Back),/nearby followb,Animation partagée : Follow B (Back),Emotes Partagees
+,Kiss,/nearby kiss,Animation partagée : Kiss,Emotes Partagees
+,Kiss 2,/nearby kiss2,Animation partagée : Kiss 2,Emotes Partagees
+,Kiss 3,/nearby kiss3,Animation partagée : Kiss 3,Emotes Partagees
+,Kiss 4,/nearby kiss4,Animation partagée : Kiss 4,Emotes Partagees
+,Kiss Cute - Neck (HOMME),/nearby kisscuteneck,Animation partagée : Kiss Cute - Neck (HOMME),Emotes Partagees
+,Kiss Cute - Neck (FEMME),/nearby kisscuteneck2,Animation partagée : Kiss Cute - Neck (FEMME),Emotes Partagees
+,Kiss Cute Cheek (HOMME),/nearby kisscutecheek,Animation partagée : Kiss Cute Cheek (HOMME),Emotes Partagees
+,Kiss Cute Cheek (FEMME),/nearby kisscutecheek2,Animation partagée : Kiss Cute Cheek (FEMME),Emotes Partagees
+,Kiss Forehead (HOMME),/nearby kisscutefh,Animation partagée : Kiss Forehead (HOMME),Emotes Partagees
+,Kiss Cute Lips (FEMME),/nearby kisslips,Animation partagée : Kiss Cute Lips (FEMME),Emotes Partagees
+,Kiss Cute Lips (HOMME),/nearby kisslips2,Animation partagée : Kiss Cute Lips (HOMME),Emotes Partagees
+,Kiss Forehead (FEMME),/nearby kisscutefh2,Animation partagée : Kiss Forehead (FEMME),Emotes Partagees
+,Couple Drinking (Wine Glasses),/nearby coupleanim,Animation partagée : Couple Drinking (Wine Glasses),Emotes Partagees
+,Couple Drinking F (Wine Glasses),/nearby coupleanim2,Animation partagée : Couple Drinking F (Wine Glasses),Emotes Partagees
+,TENIR Me,/nearby holdme,Animation partagée : TENIR Me,Emotes Partagees
+,Be Held,/nearby holdmeb,Animation partagée : Be Held,Emotes Partagees
+,TENIR Me 2,/nearby holdmec,Animation partagée : TENIR Me 2,Emotes Partagees
+,Be Held 2,/nearby holdmed,Animation partagée : Be Held 2,Emotes Partagees
+,TENIR Me 3,/nearby holdmee,Animation partagée : TENIR Me 3,Emotes Partagees
+,Be Held 3,/nearby holdmef,Animation partagée : Be Held 3,Emotes Partagees
+,Danse 1,/e dance,Danse basique,Emotes de Danse
+,DANSE 2,/e dance2,Danse : DANSE 2,Emotes de Danse
+,DANSE 3,/e dance3,Danse : DANSE 3,Emotes de Danse
+,DANSE 4,/e dance4,Danse : DANSE 4,Emotes de Danse
+,DANSE 5,/e dance5,Danse : DANSE 5,Emotes de Danse
+,DANSE 6,/e dance6,Danse : DANSE 6,Emotes de Danse
+,DANSE 7,/e dance7,Danse : DANSE 7,Emotes de Danse
+,DANSE 8,/e dance8,Danse : DANSE 8,Emotes de Danse
+,DANSE 9,/e dance9,Danse : DANSE 9,Emotes de Danse
+,DANSE F,/e dancef,Danse : DANSE F,Emotes de Danse
+,DANSE F2,/e dancef2,Danse : DANSE F2,Emotes de Danse
+,DANSE F3,/e dancef3,Danse : DANSE F3,Emotes de Danse
+,DANSE F4,/e dancef4,Danse : DANSE F4,Emotes de Danse
+,DANSE F5,/e dancef5,Danse : DANSE F5,Emotes de Danse
+,DANSE F6,/e dancef6,Danse : DANSE F6,Emotes de Danse
+,Danse CLUB,/e danceclub,Danse de boîte de nuit,Emotes de Danse
+,DANSE CLUB 2,/e danceclubb,Danse : DANSE CLUB 2,Emotes de Danse
+,DANSE CLUB 3,/e danceclubc,Danse : DANSE CLUB 3,Emotes de Danse
+,DANSE CLUB 4,/e danceclubd,Danse : DANSE CLUB 4,Emotes de Danse
+,DANSE CLUB 5,/e danceclube,Danse : DANSE CLUB 5,Emotes de Danse
+,DANSE CLUB 6,/e danceclubf,Danse : DANSE CLUB 6,Emotes de Danse
+,DANSE CLUB 7,/e danceclubg,Danse : DANSE CLUB 7,Emotes de Danse
+,DANSE CLUB 8,/e danceclubh,Danse : DANSE CLUB 8,Emotes de Danse
+,DANSE CLUB 9,/e danceclubi,Danse : DANSE CLUB 9,Emotes de Danse
+,DANSE CLUB 10,/e danceclubj,Danse : DANSE CLUB 10,Emotes de Danse
+,DANSE CLUB 11,/e danceclubk,Danse : DANSE CLUB 11,Emotes de Danse
+,DANSE CLUB 12,/e danceclubl,Danse : DANSE CLUB 12,Emotes de Danse
+,DANSE CLUB 13,/e danceclubm,Danse : DANSE CLUB 13,Emotes de Danse
+,DANSE CLUB 14,/e danceclubn,Danse : DANSE CLUB 14,Emotes de Danse
+,DANSE CLUB 15,/e danceclubo,Danse : DANSE CLUB 15,Emotes de Danse
+,DANSE CLUB 16,/e danceclubp,Danse : DANSE CLUB 16,Emotes de Danse
+,DANSE CLUB 17,/e danceclubq,Danse : DANSE CLUB 17,Emotes de Danse
+,Danse Boisson,/e dancedrink,Danse avec un verre,Emotes de Danse
+,DANSE BOISSON 2 (Wine),/e dancedrink2,Danse : DANSE BOISSON 2 (Wine),Emotes de Danse
+,DANSE BOISSON 3 (Whiskey),/e dancedrink3,Danse : DANSE BOISSON 3 (Whiskey),Emotes de Danse
+,DANSE BOISSON 4 (Whiskey),/e dancedrink4,Danse : DANSE BOISSON 4 (Whiskey),Emotes de Danse
+,DANSE BOISSON 5 (Wine),/e dancedrink5,Danse : DANSE BOISSON 5 (Wine),Emotes de Danse
+,DANSE BOISSON 6 (BIÈRE),/e dancedrink6,Danse : DANSE BOISSON 6 (BIÈRE),Emotes de Danse
+,DANSE BOISSON 7 (Wine),/e dancedrink7,Danse : DANSE BOISSON 7 (Wine),Emotes de Danse
+,DANSE BOISSON 8 (Wine),/e dancedrink8,Danse : DANSE BOISSON 8 (Wine),Emotes de Danse
+,DANSE BOISSON 9 (BIÈRE),/e dancedrink9,Danse : DANSE BOISSON 9 (BIÈRE),Emotes de Danse
+,DANSE LENT 2,/e danceslow2,Danse : DANSE LENT 2,Emotes de Danse
+,DANSE LENT 3,/e danceslow3,Danse : DANSE LENT 3,Emotes de Danse
+,DANSE LENT 4,/e danceslow4,Danse : DANSE LENT 4,Emotes de Danse
+,DANSE Upper,/e danceupper,Danse : DANSE Upper,Emotes de Danse
+,DANSE Upper 2,/e danceupper2,Danse : DANSE Upper 2,Emotes de Danse
+,Danse Timide,/e danceshy,Danse timidement,Emotes de Danse
+,DANSE Shy 2,/e danceshy2,Danse : DANSE Shy 2,Emotes de Danse
+,DANSE Shy 3,/e danceshy3,Danse : DANSE Shy 3,Emotes de Danse
+,Danse Lente,/e danceslow,Danse lentement,Emotes de Danse
+,DANSE Silly 1,/e dancesilly1,Danse : DANSE Silly 1,Emotes de Danse
+,Danse Bête,/e dancesilly,Danse de manière amusante,Emotes de Danse
+,DANSE Silly 2,/e dancesilly2,Danse : DANSE Silly 2,Emotes de Danse
+,DANSE Silly 3,/e dancesilly3,Danse : DANSE Silly 3,Emotes de Danse
+,DANSE Silly 4,/e dancesilly4,Danse : DANSE Silly 4,Emotes de Danse
+,DANSE Silly 5,/e dancesilly5,Danse : DANSE Silly 5,Emotes de Danse
+,DANSE Silly 6,/e dancesilly6,Danse : DANSE Silly 6,Emotes de Danse
+,DANSE Silly 7,/e dancesilly7,Danse : DANSE Silly 7,Emotes de Danse
+,DANSE Silly 8,/e dancesilly8,Danse : DANSE Silly 8,Emotes de Danse
+,DANSE Silly 9,/e dancesilly9,Danse : DANSE Silly 9,Emotes de Danse
+,DANSE Silly 10,/e dancesilly10,Danse : DANSE Silly 10,Emotes de Danse
+,DANSE Silly 11,/e dancesilly11,Danse : DANSE Silly 11,Emotes de Danse
+,DANSE Silly 12,/e dancesilly12,Danse : DANSE Silly 12,Emotes de Danse
+,DANSE Old,/e danceold,Danse : DANSE Old,Emotes de Danse
+,Danse Bâton,/e danceglowstick,Danse avec des bâtons lumineux,Emotes de Danse
+,DANSE Glowsticks 2,/e danceglowstick2,Danse : DANSE Glowsticks 2,Emotes de Danse
+,DANSE Glowsticks 3,/e danceglowstick3,Danse : DANSE Glowsticks 3,Emotes de Danse
+,DANSE Horse,/e dancehorse,Danse : DANSE Horse,Emotes de Danse
+,DANSE Horse 2,/e dancehorse2,Danse : DANSE Horse 2,Emotes de Danse
+,DANSE Horse 3,/e dancehorse3,Danse : DANSE Horse 3,Emotes de Danse
+,Danse Vague,/e dancewave,Fait la vague,Emotes de Danse
+,SALUER DANSE 2,/e dancewave02,Danse : SALUER DANSE 2,Emotes de Danse
+,SALUER DANSE 3,/e dancewave03,Danse : SALUER DANSE 3,Emotes de Danse
+,SALUER DANSE 4,/e dancewave04,Danse : SALUER DANSE 4,Emotes de Danse
+,SALUER DANSE 5 - Tutankhamen,/e dancewave05,Danse : SALUER DANSE 5 - Tutankhamen,Emotes de Danse
+,SALUER DANSE 6 - Tutankhamen 2,/e dancewave06,Danse : SALUER DANSE 6 - Tutankhamen 2,Emotes de Danse
+,SALUER DANSE 7 - Snake DANSE,/e dancewave07,Danse : SALUER DANSE 7 - Snake DANSE,Emotes de Danse
+,SALUER DANSE 8 - Slide DANSE,/e dancewave08,Danse : SALUER DANSE 8 - Slide DANSE,Emotes de Danse
+,SALUER DANSE 9 - Slide DANSE 2,/e dancewave09,Danse : SALUER DANSE 9 - Slide DANSE 2,Emotes de Danse
+,SALUER DANSE 10 - Robot DANSE,/e dancewave10,Danse : SALUER DANSE 10 - Robot DANSE,Emotes de Danse
+,SALUER DANSE 11 - Locking DANSE,/e dancewave11,Danse : SALUER DANSE 11 - Locking DANSE,Emotes de Danse
+,SALUER DANSE 12 - Headspin,/e dancewave12,Danse : SALUER DANSE 12 - Headspin,Emotes de Danse
+,SALUER DANSE 13 - Flaire DANSE,/e dancewave13,Danse : SALUER DANSE 13 - Flaire DANSE,Emotes de Danse
+,SALUER DANSE 14 - FEMME Crowd DANSE,/e dancewave14,Danse : SALUER DANSE 14 - FEMME Crowd DANSE,Emotes de Danse
+,SALUER DANSE 15 - Rock Up DANSE,/e dancewave15,Danse : SALUER DANSE 15 - Rock Up DANSE,Emotes de Danse
+,DANSE - ZOMBIE,/e zompopdance,Danse : DANSE - ZOMBIE,Emotes de Danse
+,DJ,/e dj,Mixe comme un DJ,Emotes de Danse
+,DJ 2,/e dj2,Danse : DJ 2,Emotes de Danse
+,DJ 3,/e dj3,Danse : DJ 3,Emotes de Danse
+,DJ 4,/e dj4,Danse : DJ 4,Emotes de Danse
+,DJ 1,/e dj1,Danse : DJ 1,Emotes de Danse
+,DJ 5,/e dj5,Danse : DJ 5,Emotes de Danse
+,DJ 6,/e dj6,Danse : DJ 6,Emotes de Danse
+,DJ 7,/e dj7,Danse : DJ 7,Emotes de Danse
+,DJ 8,/e dj8,Danse : DJ 8,Emotes de Danse
+,DJ 9,/e dj9,Danse : DJ 9,Emotes de Danse
+,DJ 10,/e dj10,Danse : DJ 10,Emotes de Danse
+,DJ 11,/e dj11,Danse : DJ 11,Emotes de Danse
+,DJ 12,/e dj12,Danse : DJ 12,Emotes de Danse
+,Twerk,/e twerk,Fait du twerk,Emotes de Danse
+,Lapdance,/e lapdance,Danse : Lapdance,Emotes de Danse
+,Lapdance 2,/e lapdance2,Danse : Lapdance 2,Emotes de Danse
+,Lapdance 3,/e lapdance3,Danse : Lapdance 3,Emotes de Danse
+,Lapdance 4,/e lapdance4,Danse : Lapdance 4,Emotes de Danse
+,Lapdance 5,/e lapdance5,Danse : Lapdance 5,Emotes de Danse
+,Lapdance 6,/e lapdance6,Danse : Lapdance 6,Emotes de Danse
+,Lapdance AVEC,/e lapdancewith,Danse : Lapdance AVEC,Emotes de Danse
+,Lapdance AVEC2,/e lapdancewith2,Danse : Lapdance AVEC2,Emotes de Danse
+,Lapdance AVEC3,/e lapdancewith3,Danse : Lapdance AVEC3,Emotes de Danse
+,Lap Chair,/e lapchair,Danse : Lap Chair,Emotes de Danse
+,Lap Chair2,/e lapchair2,Danse : Lap Chair2,Emotes de Danse
+,Lap Chair3,/e lapchair3,Danse : Lap Chair3,Emotes de Danse
+,SALSA,/e salsa,Danse la salsa,Emotes de Danse
+,DANSE Crank Dat,/e dancecrankdat,Danse : DANSE Crank Dat,Emotes de Danse
+,DANSE Crank Dat 2,/e dancecrankdat2,Danse : DANSE Crank Dat 2,Emotes de Danse
+,Monkey DANSE,/e dancemonkey,Danse : Monkey DANSE,Emotes de Danse
+,Monkey DANSE 2,/e dancemonkey2,Danse : Monkey DANSE 2,Emotes de Danse
+,Monkey DANSE 3,/e dancemonkey3,Danse : Monkey DANSE 3,Emotes de Danse
+,Boxing DANSE Solo,/e boxdance,Danse : Boxing DANSE Solo,Emotes de Danse
+,Hip Hop,/e dancehiphop,Danse hip hop,Emotes de Danse
+,Hip Hop DANSE 2,/e dancehiphop2,Danse : Hip Hop DANSE 2,Emotes de Danse
+,Hip Hop DANSE 3,/e dancehiphop3,Danse : Hip Hop DANSE 3,Emotes de Danse
+,Drill DANSE,/e dancedrill,Danse : Drill DANSE,Emotes de Danse
+,DANSE Pride A,/e dancepride,Danse : DANSE Pride A,Emotes de Danse
+,DANSE Pride B - LGBTQIA,/e danceprideb,Danse : DANSE Pride B - LGBTQIA,Emotes de Danse
+,DANSE Pride A - Bisexual,/e dancepridea,Danse : DANSE Pride A - Bisexual,Emotes de Danse
+,DANSE Pride C - Lesbian,/e dancepridec,Danse : DANSE Pride C - Lesbian,Emotes de Danse
+,DANSE Pride D - Pansexual,/e danceprided,Danse : DANSE Pride D - Pansexual,Emotes de Danse
+,DANSE Pride E - Transgender,/e dancepridee,Danse : DANSE Pride E - Transgender,Emotes de Danse
+,DANSE Pride F - Non Binary,/e dancepridef,Danse : DANSE Pride F - Non Binary,Emotes de Danse
+,DANSE Pride G - Asexual,/e danceprideg,Danse : DANSE Pride G - Asexual,Emotes de Danse
+,DANSE Pride H - Straight Ally,/e danceprideh,Danse : DANSE Pride H - Straight Ally,Emotes de Danse
+,Techno,/e technodance,Danse sur de la techno,Emotes de Danse
+,Techno DANSE 2,/e technodance2,Danse : Techno DANSE 2,Emotes de Danse
+,Techno DANSE 3,/e technodance3,Danse : Techno DANSE 3,Emotes de Danse
+,Techno DANSE 4,/e technodance4,Danse : Techno DANSE 4,Emotes de Danse
+,Aboyer,/e bdogbark,Le chien aboie,Emotes pour Animaux
+,idle_a,/e bdogbark2,Action pour animal : idle_a,Emotes pour Animaux
+,Indiquer l'avant (Grand Chien),/e bdogindicateahead,Action pour animal : Indiquer l'avant (Grand Chien),Emotes pour Animaux
+,Indiquer le haut (Grand Chien),/e bdogindicatehigh,Action pour animal : Indiquer le haut (Grand Chien),Emotes pour Animaux
+,Indicate Low (GRAND CHIEN),/e bdogindicatelow,Action pour animal : Indicate Low (GRAND CHIEN),Emotes pour Animaux
+,Mendier,/e bdogbeg,Le chien mendie,Emotes pour Animaux
+,MENDIER 2 (GRAND CHIEN),/e bdogbeg2,Action pour animal : MENDIER 2 (GRAND CHIEN),Emotes pour Animaux
+,Manger,/e bdogeat,Le chien mange,Emotes pour Animaux
+,Coucher droit,/e bdoglayright,Le chien se couche sur le côté,Emotes pour Animaux
+,Lay GAUCHE (GRAND CHIEN),/e bdoglayleft,Action pour animal : Lay GAUCHE (GRAND CHIEN),Emotes pour Animaux
+,Excité,/e bdogexcited,Le chien est excité,Emotes pour Animaux
+,S'ASSEOIR in car (GRAND CHIEN),/e bdogsitcar,Action pour animal : S'ASSEOIR in car (GRAND CHIEN),Emotes pour Animaux
+,FEMME Hump (GRAND CHIEN),/e bdogfhump,Action pour animal : FEMME Hump (GRAND CHIEN),Emotes pour Animaux
+,HOMME Hump (GRAND CHIEN),/e bdogmhump,Action pour animal : HOMME Hump (GRAND CHIEN),Emotes pour Animaux
+,Shit (GRAND CHIEN),/e bdogshit,Action pour animal : Shit (GRAND CHIEN),Emotes pour Animaux
+,Gratter,/e bdogitch,Le chien se gratte,Emotes pour Animaux
+,Dormir (Chien),/e bdogsleep,Le chien dort,Emotes pour Animaux
+,Assis,/e bdogsit,Le chien s'assoit,Emotes pour Animaux
+,Pipi,/e bdogpee,Le chien fait pipi,Emotes pour Animaux
+,URINER 2 (GRAND CHIEN),/e bdogpee2,Action pour animal : URINER 2 (GRAND CHIEN),Emotes pour Animaux
+,Glow Stick (GRAND CHIEN),/e bdogglowa,Action pour animal : Glow Stick (GRAND CHIEN),Emotes pour Animaux
+,Glow Stick Sitting (GRAND CHIEN),/e bdogglowb,Action pour animal : Glow Stick Sitting (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride A (GRAND CHIEN),/e bdogpridea,Action pour animal : S'ASSEOIR Pride A (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride B - LGBTQIA (GRAND CHIEN),/e bdogprideb,Action pour animal : S'ASSEOIR Pride B - LGBTQIA (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride C - Bisexual (GRAND CHIEN),/e bdogpridec,Action pour animal : S'ASSEOIR Pride C - Bisexual (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride D - Lesbian (GRAND CHIEN),/e bdogprided,Action pour animal : S'ASSEOIR Pride D - Lesbian (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride E - Pansexual (GRAND CHIEN),/e bdogpridee,Action pour animal : S'ASSEOIR Pride E - Pansexual (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride F - Transgender (GRAND CHIEN),/e bdogpridef,Action pour animal : S'ASSEOIR Pride F - Transgender (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride G - Non Binary (GRAND CHIEN),/e bdogprideg,Action pour animal : S'ASSEOIR Pride G - Non Binary (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride H - Asexual (GRAND CHIEN),/e bdogprideh,Action pour animal : S'ASSEOIR Pride H - Asexual (GRAND CHIEN),Emotes pour Animaux
+,S'ASSEOIR Pride I - Straight Ally (GRAND CHIEN),/e bdogpridei,Action pour animal : S'ASSEOIR Pride I - Straight Ally (GRAND CHIEN),Emotes pour Animaux
+,Firework - GRAND CHIEN,/e bdogfw,Action pour animal : Firework - GRAND CHIEN,Emotes pour Animaux
+,Frisbee (GRAND CHIEN),/e bdogfris,Action pour animal : Frisbee (GRAND CHIEN),Emotes pour Animaux
+,ABOYER (PETIT CHIEN),/e sdogbark,Action pour animal : ABOYER (PETIT CHIEN),Emotes pour Animaux
+,Itch (PETIT CHIEN),/e sdogitch,Action pour animal : Itch (PETIT CHIEN),Emotes pour Animaux
+,Lay Down (PETIT CHIEN),/e sdoglay,Action pour animal : Lay Down (PETIT CHIEN),Emotes pour Animaux
+,S'ASSEOIR (PETIT CHIEN),/e sdogsit,Action pour animal : S'ASSEOIR (PETIT CHIEN),Emotes pour Animaux
+,Lay Down (PETIT CHIEN),/e sdogld,Action pour animal : Lay Down (PETIT CHIEN),Emotes pour Animaux
+,Shake (PETIT CHIEN),/e sdogshake,Action pour animal : Shake (PETIT CHIEN),Emotes pour Animaux
+,DANSE (PETIT CHIEN),/e sdogdance,Action pour animal : DANSE (PETIT CHIEN),Emotes pour Animaux
+,DANSE 2 (PETIT CHIEN),/e sdogdance2,Action pour animal : DANSE 2 (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride A (PETIT CHIEN),/e sdogdancepridea,Action pour animal : DANSE Pride A (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride B - LGBTQIA (PETIT CHIEN),/e sdogdanceprideb,Action pour animal : DANSE Pride B - LGBTQIA (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride C - Bisexual (PETIT CHIEN),/e sdogdancepridec,Action pour animal : DANSE Pride C - Bisexual (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride D - Lesbian (PETIT CHIEN),/e sdogdanceprided,Action pour animal : DANSE Pride D - Lesbian (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride E - Pansexual (PETIT CHIEN),/e sdogdancepridee,Action pour animal : DANSE Pride E - Pansexual (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride F - Transgender (PETIT CHIEN),/e sdogdancepridef,Action pour animal : DANSE Pride F - Transgender (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride G - Non Binary (PETIT CHIEN),/e sdogdanceprideg,Action pour animal : DANSE Pride G - Non Binary (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride H - Asexual (PETIT CHIEN),/e sdogdanceprideh,Action pour animal : DANSE Pride H - Asexual (PETIT CHIEN),Emotes pour Animaux
+,DANSE Pride I - Straight Ally (PETIT CHIEN),/e sdogdancepridei,Action pour animal : DANSE Pride I - Straight Ally (PETIT CHIEN),Emotes pour Animaux
+,Baseball (PETIT CHIEN),/e sdogbb,Action pour animal : Baseball (PETIT CHIEN),Emotes pour Animaux
+,Burger (PETIT CHIEN),/e sdogburger,Action pour animal : Burger (PETIT CHIEN),Emotes pour Animaux
+,Controller (PETIT CHIEN),/e sdogcontroller,Action pour animal : Controller (PETIT CHIEN),Emotes pour Animaux
+,Dollar Bill (PETIT CHIEN),/e sdogdolla,Action pour animal : Dollar Bill (PETIT CHIEN),Emotes pour Animaux
+,Dollar Bill Scrunched (PETIT CHIEN),/e sdogdolla2,Action pour animal : Dollar Bill Scrunched (PETIT CHIEN),Emotes pour Animaux
+,RICHE Stack (PETIT CHIEN),/e sdogdolla3,Action pour animal : RICHE Stack (PETIT CHIEN),Emotes pour Animaux
+,RICHE Bag (PETIT CHIEN),/e sdogdolla4,Action pour animal : RICHE Bag (PETIT CHIEN),Emotes pour Animaux
+,Microphone (PETIT CHIEN),/e sdogmic,Action pour animal : Microphone (PETIT CHIEN),Emotes pour Animaux
+,Teddy (PETIT CHIEN),/e sdogteddy,Action pour animal : Teddy (PETIT CHIEN),Emotes pour Animaux
+,Teddy 2 (PETIT CHIEN),/e sdogteddy2,Action pour animal : Teddy 2 (PETIT CHIEN),Emotes pour Animaux
+,Tennis Ball (PETIT CHIEN),/e sdogtennis,Action pour animal : Tennis Ball (PETIT CHIEN),Emotes pour Animaux
+,Tennis Racket (PETIT CHIEN),/e sdogtennisr,Action pour animal : Tennis Racket (PETIT CHIEN),Emotes pour Animaux
+,Rose (PETIT CHIEN),/e sdogrose,Action pour animal : Rose (PETIT CHIEN),Emotes pour Animaux
+,Rose S'ASSEOIR (PETIT CHIEN),/e sdogrose2,Action pour animal : Rose S'ASSEOIR (PETIT CHIEN),Emotes pour Animaux
+,Gun Gold (PETIT CHIEN),/e sdogggun,Action pour animal : Gun Gold (PETIT CHIEN),Emotes pour Animaux
+,Gun Gold S'ASSEOIR (PETIT CHIEN),/e sdoggun2,Action pour animal : Gun Gold S'ASSEOIR (PETIT CHIEN),Emotes pour Animaux
+,Stun Gun (PETIT CHIEN),/e sdogstun,Action pour animal : Stun Gun (PETIT CHIEN),Emotes pour Animaux
+,Aviators (PETIT CHIEN),/e sdoggl1,Action pour animal : Aviators (PETIT CHIEN),Emotes pour Animaux
+,Aviators Sitting (PETIT CHIEN),/e sdoggl2,Action pour animal : Aviators Sitting (PETIT CHIEN),Emotes pour Animaux
+,Sunglasses (PETIT CHIEN),/e sdoggl3,Action pour animal : Sunglasses (PETIT CHIEN),Emotes pour Animaux
+,Sunglasses Sitting (PETIT CHIEN),/e sdoggl4,Action pour animal : Sunglasses Sitting (PETIT CHIEN),Emotes pour Animaux
+,Hot CHIEN (PETIT CHIEN),/e sdoghd1,Action pour animal : Hot CHIEN (PETIT CHIEN),Emotes pour Animaux
+,Hot CHIEN Sitting (PETIT CHIEN),/e sdoghd2,Action pour animal : Hot CHIEN Sitting (PETIT CHIEN),Emotes pour Animaux
+,Helmet 1 (PETIT CHIEN),/e sdoghlmt1,Action pour animal : Helmet 1 (PETIT CHIEN),Emotes pour Animaux
+,Helmet 2 (PETIT CHIEN),/e sdoghlmt2,Action pour animal : Helmet 2 (PETIT CHIEN),Emotes pour Animaux
+,Hat 1 (PETIT CHIEN),/e sdoghat,Action pour animal : Hat 1 (PETIT CHIEN),Emotes pour Animaux
+,Hat 2 Sitting (PETIT CHIEN),/e sdoghat2,Action pour animal : Hat 2 Sitting (PETIT CHIEN),Emotes pour Animaux
+,Steak (PETIT CHIEN),/e sdogsteak,Action pour animal : Steak (PETIT CHIEN),Emotes pour Animaux
+,Steak 2 Lay Down (PETIT CHIEN),/e sdogsteak2,Action pour animal : Steak 2 Lay Down (PETIT CHIEN),Emotes pour Animaux
+,Pride A (PETIT CHIEN),/e sdogpridea,Action pour animal : Pride A (PETIT CHIEN),Emotes pour Animaux
+,Pride B - LGBTQIA (PETIT CHIEN),/e sdogprideb,Action pour animal : Pride B - LGBTQIA (PETIT CHIEN),Emotes pour Animaux
+,Pride C - Bisexual (PETIT CHIEN),/e sdogpridec,Action pour animal : Pride C - Bisexual (PETIT CHIEN),Emotes pour Animaux
+,Pride D - Lesbian (PETIT CHIEN),/e sdogprided,Action pour animal : Pride D - Lesbian (PETIT CHIEN),Emotes pour Animaux
+,Pride E - Pansexual (PETIT CHIEN),/e sdogpridee,Action pour animal : Pride E - Pansexual (PETIT CHIEN),Emotes pour Animaux
+,Pride F - Transgender (PETIT CHIEN),/e sdogpridef,Action pour animal : Pride F - Transgender (PETIT CHIEN),Emotes pour Animaux
+,Pride G - Non Binary (PETIT CHIEN),/e sdogprideg,Action pour animal : Pride G - Non Binary (PETIT CHIEN),Emotes pour Animaux
+,Pride H - Non Binary (PETIT CHIEN),/e sdogprideh,Action pour animal : Pride H - Non Binary (PETIT CHIEN),Emotes pour Animaux
+,Pride I - Asexual (PETIT CHIEN),/e sdogpridei,Action pour animal : Pride I - Asexual (PETIT CHIEN),Emotes pour Animaux
+,Pride A S'ASSEOIR (PETIT CHIEN),/e sdogpridesita,Action pour animal : Pride A S'ASSEOIR (PETIT CHIEN),Emotes pour Animaux
+,Pride B S'ASSEOIR LGBTQIA (PETIT CHIEN),/e sdogpridesitb,Action pour animal : Pride B S'ASSEOIR LGBTQIA (PETIT CHIEN),Emotes pour Animaux
+,Pride C S'ASSEOIR Bisexual (PETIT CHIEN),/e sdogpridesitc,Action pour animal : Pride C S'ASSEOIR Bisexual (PETIT CHIEN),Emotes pour Animaux
+,Pride D S'ASSEOIR Lesbian (PETIT CHIEN),/e sdogpridesitd,Action pour animal : Pride D S'ASSEOIR Lesbian (PETIT CHIEN),Emotes pour Animaux
+,Pride E S'ASSEOIR Pansexual (PETIT CHIEN),/e sdogpridesite,Action pour animal : Pride E S'ASSEOIR Pansexual (PETIT CHIEN),Emotes pour Animaux
+,Pride F S'ASSEOIR Transgender (PETIT CHIEN),/e sdogpridesitf,Action pour animal : Pride F S'ASSEOIR Transgender (PETIT CHIEN),Emotes pour Animaux
+,Pride G S'ASSEOIR Non Binary (PETIT CHIEN),/e sdogpridesitg,Action pour animal : Pride G S'ASSEOIR Non Binary (PETIT CHIEN),Emotes pour Animaux
+,Pride H S'ASSEOIR Asexual (PETIT CHIEN),/e sdogpridesith,Action pour animal : Pride H S'ASSEOIR Asexual (PETIT CHIEN),Emotes pour Animaux
+,Pride I S'ASSEOIR Straight Ally (PETIT CHIEN),/e sdogpridesiti,Action pour animal : Pride I S'ASSEOIR Straight Ally (PETIT CHIEN),Emotes pour Animaux
+,URINER (PETIT CHIEN),/e sdogpee,Action pour animal : URINER (PETIT CHIEN),Emotes pour Animaux
+,Shit (PETIT CHIEN),/e sdogshit,Action pour animal : Shit (PETIT CHIEN),Emotes pour Animaux
+,Firework - PETIT CHIEN,/e sdogfw,Action pour animal : Firework - PETIT CHIEN,Emotes pour Animaux
+,Frisbee (PETIT CHIEN),/e sdogfris,Action pour animal : Frisbee (PETIT CHIEN),Emotes pour Animaux
+,Chat Dormir,/e catsleep,Le chat dort,Emotes pour Animaux
+,DORMIR 2 (CHAT),/e catsleep2,Action pour animal : DORMIR 2 (CHAT),Emotes pour Animaux
+,Lay and Watch (CHAT),/e catlayobserve,Action pour animal : Lay and Watch (CHAT),Emotes pour Animaux
+,Lay and Watch 2 (CHAT),/e catlaywatch,Action pour animal : Lay and Watch 2 (CHAT),Emotes pour Animaux
+,Chat Étirer,/e catstretch,Le chat s'étire,Emotes pour Animaux
+,Panic (CHAT),/e catpanic,Action pour animal : Panic (CHAT),Emotes pour Animaux
+,Play MORT (CHAT),/e catplaydead,Action pour animal : Play MORT (CHAT),Emotes pour Animaux
+,Play MORT 2 (CHAT),/e catplaydead2,Action pour animal : Play MORT 2 (CHAT),Emotes pour Animaux
+,Pensive (CHAT),/e catpensive,Action pour animal : Pensive (CHAT),Emotes pour Animaux
+,Shuffle DROITE (CHAT),/e catshuffleright,Action pour animal : Shuffle DROITE (CHAT),Emotes pour Animaux
+,Shuffle GAUCHE (CHAT),/e catshuffleleft,Action pour animal : Shuffle GAUCHE (CHAT),Emotes pour Animaux
+,Coyote INSPECTER,/e coyinspect,Action pour animal : Coyote INSPECTER,Emotes pour Animaux
+,Coyote ACQUIESCER,/e coyagree,Action pour animal : Coyote ACQUIESCER,Emotes pour Animaux
+,Coyote Hurler,/e coyhowl,Le coyote hurle,Emotes pour Animaux
+,Coyote Play MORT,/e coyplaydead,Action pour animal : Coyote Play MORT,Emotes pour Animaux
+,Coyote Rest,/e coyrest,Action pour animal : Coyote Rest,Emotes pour Animaux
+,Coyote S'ASSEOIR,/e coysit,Action pour animal : Coyote S'ASSEOIR,Emotes pour Animaux
+,Distributeur,/e atm,Utilise un distributeur automatique,Emotes Standard
+,Barbecue,/e bbq,Fait un barbecue,Emotes Standard
+,SDF,/e bumbin,Fouille dans les poubelles,Emotes Standard
+,Acclamation,/e cheer,Acclame avec enthousiasme,Emotes Standard
+,Tractions,/e chinup,Fait des tractions,Emotes Standard
+,Presse-papiers,/e clipboard2,Prend des notes,Emotes Standard
+,Policier,/e cop,Posture de policier,Emotes Standard
+,Perceuse,/e drill,Utilise une perceuse,Emotes Standard
+,Filmer choqué,/e filmshocking,Filme une scène choquante,Emotes Standard
+,Flexion,/e flex,Contracte ses muscles,Emotes Standard
+,Garde,/e guard,Posture de garde,Emotes Standard
+,Jardinage,/e garden,Jardine,Emotes Standard
+,Marteau,/e hammer,Utilise un marteau,Emotes Standard
+,Détente,/e hangout,Se détend,Emotes Standard
+,Impatient,/e impatient,Montre de l'impatience,Emotes Standard
+,Concierge,/e janitor,Passe le balai,Emotes Standard
+,Jogging,/e jog,Fait du jogging sur place,Emotes Standard
+,S'agenouiller,/e kneel,Pose un genou à terre,Postures
+,S'adosser,/e lean,S'adosse contre un mur,Postures
+,Accouder,/e leanbar,S'accoude au comptoir,Emotes Standard
+,Guetter,/e lookout,Regarde au loin,Emotes Standard
+,FÉMININ de chambre,/e maid,Nettoie,Emotes Standard
+,Médecin,/e medic,Posture médicale,Emotes Standard
+,Musicien,/e musician,Joue d'un instrument,Emotes Standard
+,Bloc-notes,/e notepad2,Écrit sur un bloc-notes,Emotes Standard
+,Parcmètre,/e parkingmeter,Vérifie le parcmètre,Emotes Standard
+,Fête,/e party,Fait la fête,Emotes Standard
+,SMS,/e texting,Envoie un SMS,Emotes Standard
+,Prostitue DÉFONCÉ,/e prosthigh,Animation standard : Prostitue DÉFONCÉ,Emotes Standard
+,Prostitue Low,/e prostlow,Animation standard : Prostitue Low,Emotes Standard
+,Puddle,/e puddle,Animation standard : Puddle,Emotes Standard
+,Record,/e record,Animation standard : Record,Emotes Standard
+,Fumer,/e smoke,Fume une cigarette,Emotes Standard
+,Joint,/e smokeweed,Fume un joint,Emotes Standard
+,Smoke Weed (FEMME),/e smokeweed2,Animation standard : Smoke Weed (FEMME),Emotes Standard
+,Statue,/e statue,Animation standard : Statue,Emotes Standard
+,Weld,/e weld,Animation standard : Weld,Emotes Standard
+,Window Shop,/e windowshop,Animation standard : Window Shop,Emotes Standard
+,Yoga,/e yoga,Fait du yoga,Emotes Standard
+,Agacé,/e annoyed,Montre de l'agacement,Emotes Standard
+,Dispenser,/e dispenser,Animation standard : Dispenser,Emotes Standard
+,Menotté avant,/e cuffedfront,Menotté à l'avant,Emotes Standard
+,Menotté dos,/e cuffedback,Menotté dans le dos,Emotes Standard
+,Dazzle Me Pose 1,/e dazzle1,Animation standard : Dazzle Me Pose 1,Emotes Standard
+,Dazzle Me Pose 2,/e dazzle2,Animation standard : Dazzle Me Pose 2,Emotes Standard
+,Dazzle Me Pose 3,/e dazzle3,Animation standard : Dazzle Me Pose 3,Emotes Standard
+,Dazzle Me Pose 4,/e dazzle4,Animation standard : Dazzle Me Pose 4,Emotes Standard
+,Dazzle Me Pose 5,/e dazzle5,Animation standard : Dazzle Me Pose 5,Emotes Standard
+,Dazzle Me Pose 6,/e dazzle6,Animation standard : Dazzle Me Pose 6,Emotes Standard
+,Dazzle Me Pose 7,/e dazzle7,Animation standard : Dazzle Me Pose 7,Emotes Standard
+,Mort,/e dead2,Fait le mort,Emotes Standard
+,FEMME SE TENIR DEBOUT Cute Pose,/e femalestandcute,Animation standard : FEMME SE TENIR DEBOUT Cute Pose,Emotes Standard
+,FEMME SE TENIR DEBOUT Cute Pose 1,/e femalestandcute1,Animation standard : FEMME SE TENIR DEBOUT Cute Pose 1,Emotes Standard
+,FEMME SE TENIR DEBOUT Cute Pose 2,/e femalestandcute2,Animation standard : FEMME SE TENIR DEBOUT Cute Pose 2,Emotes Standard
+,FEMME SE TENIR DEBOUT Cute Pose 3,/e femalestandcute3,Animation standard : FEMME SE TENIR DEBOUT Cute Pose 3,Emotes Standard
+,FEMME SE TENIR DEBOUT Cute Pose Finger,/e femalestandcutefinger,Animation standard : FEMME SE TENIR DEBOUT Cute Pose Finger,Emotes Standard
+,FEMME SE TENIR DEBOUT Cute Pose 4,/e femalestandcute4,Animation standard : FEMME SE TENIR DEBOUT Cute Pose 4,Emotes Standard
+,HOMME SE TENIR DEBOUT Pose,/e malestandpose,Animation standard : HOMME SE TENIR DEBOUT Pose,Emotes Standard
+,FEMME S'ASSEOIR Cute,/e femalesitcute,Animation standard : FEMME S'ASSEOIR Cute,Emotes Standard
+,FEMME S'ASSEOIR Cute 1,/e femalesitcute1,Animation standard : FEMME S'ASSEOIR Cute 1,Emotes Standard
+,FEMME S'ASSEOIR Cute 2,/e femalesitcute2,Animation standard : FEMME S'ASSEOIR Cute 2,Emotes Standard
+,FEMME On Knees Pose,/e femaleonknees,Animation standard : FEMME On Knees Pose,Emotes Standard
+,FEMME On Knees Pose 1,/e femaleonknees1,Animation standard : FEMME On Knees Pose 1,Emotes Standard
+,FEMME On Knees Pose 2,/e femaleonknees2,Animation standard : FEMME On Knees Pose 2,Emotes Standard
+,Fashion Pose Pose 1,/e fashionpose1,Animation standard : Fashion Pose Pose 1,Emotes Standard
+,Fashion Pose Pose 2,/e fashionpose2,Animation standard : Fashion Pose Pose 2,Emotes Standard
+,Fashion Pose Pose 3,/e fashionpose3,Animation standard : Fashion Pose Pose 3,Emotes Standard
+,Fashion Pose Pose 4,/e fashionpose4,Animation standard : Fashion Pose Pose 4,Emotes Standard
+,Fashion Pose Pose 5,/e fashionpose5,Animation standard : Fashion Pose Pose 5,Emotes Standard
+,Fashion Pose Pose 6,/e fashionpose6,Animation standard : Fashion Pose Pose 6,Emotes Standard
+,Fashion Pose Pose 7,/e fashionpose7,Animation standard : Fashion Pose Pose 7,Emotes Standard
+,Fashion Pose Pose 8,/e fashionpose8,Animation standard : Fashion Pose Pose 8,Emotes Standard
+,Fashion Pose Pose 9,/e fashionpose9,Animation standard : Fashion Pose Pose 9,Emotes Standard
+,Beast,/e beast,Animation standard : Beast,Emotes Standard
+,Chill,/e chill,Animation standard : Chill,Emotes Standard
+,Cloudgaze,/e cloudgaze,Animation standard : Cloudgaze,Emotes Standard
+,Cloudgaze 2,/e cloudgaze2,Animation standard : Cloudgaze 2,Emotes Standard
+,Crouch & Reach,/e crouchreach,Animation standard : Crouch & Reach,Emotes Standard
+,Crouch & Reach 2,/e crouchreach2,Animation standard : Crouch & Reach 2,Emotes Standard
+,Daydream In The Clouds,/e daydream,Animation standard : Daydream In The Clouds,Emotes Standard
+,UwU 2,/e uwu2,Animation standard : UwU 2,Emotes Standard
+,Rawr,/e rawr,Animation standard : Rawr,Emotes Standard
+,Stop,/e stop,Fait signe de s'arrêter,Emotes Standard
+,INSOLENT,/e sassy,Animation standard : INSOLENT,Emotes Standard
+,S'ASSEOIR TRISTE 3,/e sitsad3,Animation standard : S'ASSEOIR TRISTE 3,Emotes Standard
+,S'ASSEOIR TRISTE 4,/e sitsad4,Animation standard : S'ASSEOIR TRISTE 4,Emotes Standard
+,Bend over,/e bend,Animation standard : Bend over,Emotes Standard
+,Prone,/e prone,Animation standard : Prone,Emotes Standard
+,Pullover,/e pullover,Animation standard : Pullover,Emotes Standard
+,Idle,/e idle,Animation standard : Idle,Emotes Standard
+,Idle 8,/e idle8,Animation standard : Idle 8,Emotes Standard
+,Idle 9,/e idle9,Animation standard : Idle 9,Emotes Standard
+,Idle 10,/e idle10,Animation standard : Idle 10,Emotes Standard
+,Idle 11,/e idle11,Animation standard : Idle 11,Emotes Standard
+,Idle 12,/e idle12,Animation standard : Idle 12,Emotes Standard
+,Idle 13,/e idle13,Animation standard : Idle 13,Emotes Standard
+,Idle 14,/e idle14,Animation standard : Idle 14,Emotes Standard
+,Idle 15,/e idle15,Animation standard : Idle 15,Emotes Standard
+,Idle 16,/e idle16,Animation standard : Idle 16,Emotes Standard
+,Idle 17,/e idle17,Animation standard : Idle 17,Emotes Standard
+,Idle 18,/e idle18,Animation standard : Idle 18,Emotes Standard
+,Idle 19,/e idle19,Animation standard : Idle 19,Emotes Standard
+,Idle 2,/e idle2,Animation standard : Idle 2,Emotes Standard
+,Idle 3,/e idle3,Animation standard : Idle 3,Emotes Standard
+,Idle 4,/e idle4,Animation standard : Idle 4,Emotes Standard
+,Idle 5,/e idle5,Animation standard : Idle 5,Emotes Standard
+,Idle 6,/e idle6,Animation standard : Idle 6,Emotes Standard
+,Idle 7,/e idle7,Animation standard : Idle 7,Emotes Standard
+,Idle IVRE,/e idledrunk,Animation standard : Idle IVRE,Emotes Standard
+,Idle IVRE 2,/e idledrunk2,Animation standard : Idle IVRE 2,Emotes Standard
+,Idle IVRE 3,/e idledrunk3,Animation standard : Idle IVRE 3,Emotes Standard
+,impatient 2,/e impatient2,Animation standard : impatient 2,Emotes Standard
+,AIR GUITARE,/e airguitar,Animation standard : AIR GUITARE,Emotes Standard
+,AIR Synth,/e airsynth,Animation standard : AIR Synth,Emotes Standard
+,Argue,/e argue,Animation standard : Argue,Emotes Standard
+,Argue 2,/e argue2,Animation standard : Argue 2,Emotes Standard
+,Argue 3,/e argue3,Animation standard : Argue 3,Emotes Standard
+,Argue 4,/e argue4,Animation standard : Argue 4,Emotes Standard
+,Argue COLÈRE 1,/e argue5,Animation standard : Argue COLÈRE 1,Emotes Standard
+,Argue COLÈRE 2,/e argue6,Animation standard : Argue COLÈRE 2,Emotes Standard
+,Argue 7,/e argue7,Animation standard : Argue 7,Emotes Standard
+,Argue 8,/e argue8,Animation standard : Argue 8,Emotes Standard
+,Argue 9,/e argue9,Animation standard : Argue 9,Emotes Standard
+,Bartender,/e bartender,Animation standard : Bartender,Emotes Standard
+,Blow Kiss,/e blowkiss,Animation standard : Blow Kiss,Emotes Standard
+,Blow Kiss 2,/e blowkiss2,Animation standard : Blow Kiss 2,Emotes Standard
+,Curtsy,/e curtsy,Animation standard : Curtsy,Emotes Standard
+,Bring It On,/e bringiton,Animation standard : Bring It On,Emotes Standard
+,Come at me bro,/e comeatmebro,Animation standard : Come at me bro,Emotes Standard
+,POLICIER 2,/e cop2,Animation standard : POLICIER 2,Emotes Standard
+,POLICIER 3,/e cop3,Animation standard : POLICIER 3,Emotes Standard
+,Bras croisés,/e crossarms,Croise les bras sur la poitrine,Postures
+,BRAS CROISÉS 2,/e crossarms2,Animation standard : BRAS CROISÉS 2,Emotes Standard
+,BRAS CROISÉS 3,/e crossarms3,Animation standard : BRAS CROISÉS 3,Emotes Standard
+,BRAS CROISÉS 4,/e crossarms4,Animation standard : BRAS CROISÉS 4,Emotes Standard
+,BRAS CROISÉS 5,/e crossarms5,Animation standard : BRAS CROISÉS 5,Emotes Standard
+,BRAS CROISÉS 6,/e crossarms6,Animation standard : BRAS CROISÉS 6,Emotes Standard
+,BRAS CROISÉS 7,/e crossarms7,Animation standard : BRAS CROISÉS 7,Emotes Standard
+,BRAS CROISÉS 8,/e crossarms8,Animation standard : BRAS CROISÉS 8,Emotes Standard
+,BRAS CROISÉS 9,/e crossarms9,Animation standard : BRAS CROISÉS 9,Emotes Standard
+,Fold Arms,/e foldarms,Animation standard : Fold Arms,Emotes Standard
+,Fold Arms 2,/e foldarms2,Animation standard : Fold Arms 2,Emotes Standard
+,BRAS CROISÉS Side,/e crossarmsside,Animation standard : BRAS CROISÉS Side,Emotes Standard
+,BRAS CROISÉS Side 2,/e crossarmsside2,Animation standard : BRAS CROISÉS Side 2,Emotes Standard
+,Damn,/e damn,Animation standard : Damn,Emotes Standard
+,Damn 2,/e damn2,Animation standard : Damn 2,Emotes Standard
+,Devestated,/e devestated,Animation standard : Devestated,Emotes Standard
+,POINTER Down,/e pointdown,Animation standard : POINTER Down,Emotes Standard
+,POINTER Down,/e pointpose,Animation standard : POINTER Down,Emotes Standard
+,Surrender,/e surrender,Animation standard : Surrender,Emotes Standard
+,Surrender 2,/e surrender2,Animation standard : Surrender 2,Emotes Standard
+,Surrender 3,/e surrender3,Animation standard : Surrender 3,Emotes Standard
+,Surrender 4,/e surrender4,Animation standard : Surrender 4,Emotes Standard
+,Surrender 5,/e surrender5,Animation standard : Surrender 5,Emotes Standard
+,Surrender 6,/e surrender6,Animation standard : Surrender 6,Emotes Standard
+,Surrender 7,/e surrender7,Animation standard : Surrender 7,Emotes Standard
+,Surrender 8,/e surrender8,Animation standard : Surrender 8,Emotes Standard
+,Facepalm 2,/e facepalm2,Animation standard : Facepalm 2,Emotes Standard
+,Désespoir,/e facepalm,Se prend le visage dans la main,Emotes Standard
+,Facepalm 3,/e facepalm3,Animation standard : Facepalm 3,Emotes Standard
+,Facepalm 4,/e facepalm4,Animation standard : Facepalm 4,Emotes Standard
+,Fall Over,/e fallover,Animation standard : Fall Over,Emotes Standard
+,Fall Over 2,/e fallover2,Animation standard : Fall Over 2,Emotes Standard
+,Fall Over 3,/e fallover3,Animation standard : Fall Over 3,Emotes Standard
+,Fall Over 4,/e fallover4,Animation standard : Fall Over 4,Emotes Standard
+,Fall Over 5,/e fallover5,Animation standard : Fall Over 5,Emotes Standard
+,Fall Asleep,/e fallasleep,Animation standard : Fall Asleep,Emotes Standard
+,Fall Asleep 2,/e fallasleep2,Animation standard : Fall Asleep 2,Emotes Standard
+,Fight Me,/e fightme,Animation standard : Fight Me,Emotes Standard
+,Fight Me 2,/e fightme2,Animation standard : Fight Me 2,Emotes Standard
+,Finger,/e finger,Animation standard : Finger,Emotes Standard
+,Finger 2,/e finger2,Animation standard : Finger 2,Emotes Standard
+,Poignée de main,/e handshake,Serre la main,Emotes Partagees
+,POIGNÉE DE MAIN 2,/e handshake2,Animation standard : POIGNÉE DE MAIN 2,Emotes Standard
+,Wait,/e wait,Animation standard : Wait,Emotes Standard
+,Wait 2,/e wait2,Animation standard : Wait 2,Emotes Standard
+,Wait 3,/e wait3,Animation standard : Wait 3,Emotes Standard
+,Wait 4,/e wait4,Animation standard : Wait 4,Emotes Standard
+,Wait 5,/e wait5,Animation standard : Wait 5,Emotes Standard
+,Wait 6,/e wait6,Animation standard : Wait 6,Emotes Standard
+,Wait 7,/e wait7,Animation standard : Wait 7,Emotes Standard
+,Wait 8,/e wait8,Animation standard : Wait 8,Emotes Standard
+,Wait 9,/e wait9,Animation standard : Wait 9,Emotes Standard
+,Wait 10,/e wait10,Animation standard : Wait 10,Emotes Standard
+,Wait 11,/e wait11,Animation standard : Wait 11,Emotes Standard
+,Wait 12,/e wait12,Animation standard : Wait 12,Emotes Standard
+,Wait 13,/e wait13,Animation standard : Wait 13,Emotes Standard
+,RANDONNÉE,/e hiking,Animation standard : RANDONNÉE,Emotes Standard
+,CÂLIN Me,/e hugme,Animation standard : CÂLIN Me,Emotes Standard
+,CÂLIN Me 2,/e hugme2,Animation standard : CÂLIN Me 2,Emotes Standard
+,INSPECTER,/e inspect,Animation standard : INSPECTER,Emotes Standard
+,INSPECTER 2,/e inspect2,Animation standard : INSPECTER 2,Emotes Standard
+,INSPECTER 3,/e inspect3,Animation standard : INSPECTER 3,Emotes Standard
+,Jazzhands,/e jazzhands,Animation standard : Jazzhands,Emotes Standard
+,JOGGING 2,/e jog2,Animation standard : JOGGING 2,Emotes Standard
+,JOGGING 3,/e jog3,Animation standard : JOGGING 3,Emotes Standard
+,JOGGING 4,/e jog4,Animation standard : JOGGING 4,Emotes Standard
+,JOGGING 5,/e jog5,Animation standard : JOGGING 5,Emotes Standard
+,Jumping Jacks,/e jumpingjacks,Animation standard : Jumping Jacks,Emotes Standard
+,S'AGENOUILLER 2,/e kneel2,Animation standard : S'AGENOUILLER 2,Emotes Standard
+,S'AGENOUILLER 3,/e kneel3,Animation standard : S'AGENOUILLER 3,Emotes Standard
+,S'AGENOUILLER 4,/e kneel4,Animation standard : S'AGENOUILLER 4,Emotes Standard
+,S'AGENOUILLER 5,/e kneel5,Animation standard : S'AGENOUILLER 5,Emotes Standard
+,S'AGENOUILLER Hide,/e kneelhide,Animation standard : S'AGENOUILLER Hide,Emotes Standard
+,S'AGENOUILLER And PLEURER,/e kneelcry,Animation standard : S'AGENOUILLER And PLEURER,Emotes Standard
+,S'AGENOUILLER Thot Instagram,/e kneelthot,Animation standard : S'AGENOUILLER Thot Instagram,Emotes Standard
+,S'AGENOUILLER Bored Pose,/e kneelbored,Animation standard : S'AGENOUILLER Bored Pose,Emotes Standard
+,S'AGENOUILLER Peace Sign Pose,/e kneelpeace,Animation standard : S'AGENOUILLER Peace Sign Pose,Emotes Standard
+,Shoe Kick Pose,/e shoepose,Animation standard : Shoe Kick Pose,Emotes Standard
+,Rap / Sing,/e rap,Animation standard : Rap / Sing,Emotes Standard
+,Squat Gun Pose - GAUCHE,/e squatgunpose,Animation standard : Squat Gun Pose - GAUCHE,Emotes Standard
+,Squat Gun Pose 3,/e squatgunpose3,Animation standard : Squat Gun Pose 3,Emotes Standard
+,Knock,/e knock,Animation standard : Knock,Emotes Standard
+,Knock 2,/e knock2,Animation standard : Knock 2,Emotes Standard
+,Knuckle Crunch,/e knucklecrunch,Animation standard : Knuckle Crunch,Emotes Standard
+,S'ADOSSER 2,/e lean2,Animation standard : S'ADOSSER 2,Emotes Standard
+,S'ADOSSER 3,/e lean3,Animation standard : S'ADOSSER 3,Emotes Standard
+,S'ADOSSER 4,/e lean4,Animation standard : S'ADOSSER 4,Emotes Standard
+,S'ADOSSER 5,/e lean5,Animation standard : S'ADOSSER 5,Emotes Standard
+,S'ADOSSER 6,/e lean6,Animation standard : S'ADOSSER 6,Emotes Standard
+,S'ADOSSER Flirt,/e leanflirt,Animation standard : S'ADOSSER Flirt,Emotes Standard
+,S'ADOSSER Bar 2,/e leanbar2,Animation standard : S'ADOSSER Bar 2,Emotes Standard
+,S'ADOSSER Bar 3,/e leanbar3,Animation standard : S'ADOSSER Bar 3,Emotes Standard
+,S'ADOSSER Bar 4,/e leanbar4,Animation standard : S'ADOSSER Bar 4,Emotes Standard
+,S'ADOSSER DÉFONCÉ,/e leanhigh,Animation standard : S'ADOSSER DÉFONCÉ,Emotes Standard
+,S'ADOSSER DÉFONCÉ 2,/e leanhigh2,Animation standard : S'ADOSSER DÉFONCÉ 2,Emotes Standard
+,Leanside,/e leanside,Animation standard : Leanside,Emotes Standard
+,Leanside 2,/e leanside2,Animation standard : Leanside 2,Emotes Standard
+,Leanside 3,/e leanside3,Animation standard : Leanside 3,Emotes Standard
+,Leanside 4,/e leanside4,Animation standard : Leanside 4,Emotes Standard
+,Leanside 5,/e leanside5,Animation standard : Leanside 5,Emotes Standard
+,S'ADOSSER On Table,/e leanplan,Animation standard : S'ADOSSER On Table,Emotes Standard
+,Me,/e me,Animation standard : Me,Emotes Standard
+,Mechanic,/e mechanic,Animation standard : Mechanic,Emotes Standard
+,Mechanic 2,/e mechanic2,Animation standard : Mechanic 2,Emotes Standard
+,Mechanic 3,/e mechanic3,Animation standard : Mechanic 3,Emotes Standard
+,Mechanic 4,/e mechanic4,Animation standard : Mechanic 4,Emotes Standard
+,Mechanic 5,/e mechanic5,Animation standard : Mechanic 5,Emotes Standard
+,SECOURISTE 2,/e medic2,Animation standard : SECOURISTE 2,Emotes Standard
+,Meditate,/e meditate,Animation standard : Meditate,Emotes Standard
+,Meditate 2,/e meditate2,Animation standard : Meditate 2,Emotes Standard
+,Meditate 3,/e meditate3,Animation standard : Meditate 3,Emotes Standard
+,Metal,/e metal,Animation standard : Metal,Emotes Standard
+,No,/e no,Animation standard : No,Emotes Standard
+,No 2,/e no2,Animation standard : No 2,Emotes Standard
+,Nose Pick,/e nosepick,Animation standard : Nose Pick,Emotes Standard
+,No Way,/e noway,Animation standard : No Way,Emotes Standard
+,OK,/e ok,Animation standard : OK,Emotes Standard
+,Dock,/e dock,Animation standard : Dock,Emotes Standard
+,Out of Breath,/e outofbreath,Animation standard : Out of Breath,Emotes Standard
+,Pickup,/e pickup,Animation standard : Pickup,Emotes Standard
+,Push,/e push,Animation standard : Push,Emotes Standard
+,Push 2,/e push2,Animation standard : Push 2,Emotes Standard
+,Montrer du doigt,/e point,Pointe le doigt vers l'avant,Emotes Standard
+,Pompes,/e pushup,Fait des pompes,Emotes Standard
+,Countdown,/e countdown,Animation standard : Countdown,Emotes Standard
+,POINTER DROITE,/e pointright,Animation standard : POINTER DROITE,Emotes Standard
+,Salut militaire,/e salute,Fait un salut militaire,Emotes Standard
+,SALUT 2,/e salute2,Animation standard : SALUT 2,Emotes Standard
+,SALUT 3,/e salute3,Animation standard : SALUT 3,Emotes Standard
+,EFFRAYÉ,/e scared,Animation standard : EFFRAYÉ,Emotes Standard
+,EFFRAYÉ 2,/e scared2,Animation standard : EFFRAYÉ 2,Emotes Standard
+,EFFRAYÉ 2,/e scared3,Animation standard : EFFRAYÉ 2,Emotes Standard
+,Screw You,/e screwyou,Animation standard : Screw You,Emotes Standard
+,Shake Off,/e shakeoff,Animation standard : Shake Off,Emotes Standard
+,Shot,/e shot,Animation standard : Shot,Emotes Standard
+,Dormir,/e sleep,S'endort,Emotes Standard
+,Bum DORMIR,/e bumsleep,Animation standard : Bum DORMIR,Emotes Standard
+,HAUSSER LES ÉPAULES,/e shrug,Animation standard : HAUSSER LES ÉPAULES,Emotes Standard
+,HAUSSER LES ÉPAULES 2,/e shrug2,Animation standard : HAUSSER LES ÉPAULES 2,Emotes Standard
+,S'asseoir,/e sit,S'assoit sur le sol ou une chaise invisible,Postures
+,S'ASSEOIR 2,/e sit2,Animation standard : S'ASSEOIR 2,Emotes Standard
+,S'ASSEOIR 3,/e sit3,Animation standard : S'ASSEOIR 3,Emotes Standard
+,S'ASSEOIR 4,/e sit4,Animation standard : S'ASSEOIR 4,Emotes Standard
+,S'ASSEOIR 5,/e sit5,Animation standard : S'ASSEOIR 5,Emotes Standard
+,S'ASSEOIR 6,/e sit6,Animation standard : S'ASSEOIR 6,Emotes Standard
+,S'ASSEOIR 7,/e sit7,Animation standard : S'ASSEOIR 7,Emotes Standard
+,S'ASSEOIR 8,/e sit8,Animation standard : S'ASSEOIR 8,Emotes Standard
+,S'ASSEOIR 9,/e sit9,Animation standard : S'ASSEOIR 9,Emotes Standard
+,S'ASSEOIR 10,/e sit10,Animation standard : S'ASSEOIR 10,Emotes Standard
+,S'ASSEOIR Middle Finger,/e sitfu,Animation standard : S'ASSEOIR Middle Finger,Emotes Standard
+,Welcome Back,/e welcomeback,Animation standard : Welcome Back,Emotes Standard
+,Wall Pose,/e wallpose,Animation standard : Wall Pose,Emotes Standard
+,Wall Pose 2,/e wallpose2,Animation standard : Wall Pose 2,Emotes Standard
+,Wall Pose 3,/e wallpose3,Animation standard : Wall Pose 3,Emotes Standard
+,Wall Pose 4,/e wallpose4,Animation standard : Wall Pose 4,Emotes Standard
+,Wall Pose 5,/e wallpose5,Animation standard : Wall Pose 5,Emotes Standard
+,Window Elbow,/e elbow,Animation standard : Window Elbow,Emotes Standard
+,Window Elbow 2,/e elbow2,Animation standard : Window Elbow 2,Emotes Standard
+,S'ASSEOIR S'ADOSSER,/e sitlean,Animation standard : S'ASSEOIR S'ADOSSER,Emotes Standard
+,S'ASSEOIR S'ADOSSER 2,/e sitlean2,Animation standard : S'ASSEOIR S'ADOSSER 2,Emotes Standard
+,S'ASSEOIR S'ADOSSER 3,/e sitlean3,Animation standard : S'ASSEOIR S'ADOSSER 3,Emotes Standard
+,S'ASSEOIR TRISTE,/e sitsad,Animation standard : S'ASSEOIR TRISTE,Emotes Standard
+,S'ASSEOIR TRISTE 2,/e sitsad2,Animation standard : S'ASSEOIR TRISTE 2,Emotes Standard
+,S'ASSEOIR EFFRAYÉ,/e sitscared,Animation standard : S'ASSEOIR EFFRAYÉ,Emotes Standard
+,S'ASSEOIR EFFRAYÉ 2,/e sitscared2,Animation standard : S'ASSEOIR EFFRAYÉ 2,Emotes Standard
+,S'ASSEOIR EFFRAYÉ 3,/e sitscared3,Animation standard : S'ASSEOIR EFFRAYÉ 3,Emotes Standard
+,S'ASSEOIR IVRE,/e sitdrunk,Animation standard : S'ASSEOIR IVRE,Emotes Standard
+,S'ASSEOIR Chair,/e sitchair,Animation standard : S'ASSEOIR Chair,Emotes Standard
+,S'ASSEOIR Chair 2,/e sitchair2,Animation standard : S'ASSEOIR Chair 2,Emotes Standard
+,S'ASSEOIR Chair 3 (FEMME),/e sitchair3,Animation standard : S'ASSEOIR Chair 3 (FEMME),Emotes Standard
+,S'ASSEOIR Chair 4 - Side,/e sitchair4,Animation standard : S'ASSEOIR Chair 4 - Side,Emotes Standard
+,S'ASSEOIR Chair Legs Crossed,/e sitchair5,Animation standard : S'ASSEOIR Chair Legs Crossed,Emotes Standard
+,S'ASSEOIR Chair S'ADOSSER Back,/e sitchair6,Animation standard : S'ASSEOIR Chair S'ADOSSER Back,Emotes Standard
+,S'ASSEOIR Chair Attentive,/e sitchair7,Animation standard : S'ASSEOIR Chair Attentive,Emotes Standard
+,S'ASSEOIR Chair Lonely,/e sitchair8,Animation standard : S'ASSEOIR Chair Lonely,Emotes Standard
+,S'ASSEOIR toilet,/e sittoilet,Animation standard : S'ASSEOIR toilet,Emotes Standard
+,S'ASSEOIR Toilet 2,/e sittoilet2,Animation standard : S'ASSEOIR Toilet 2,Emotes Standard
+,S'ASSEOIR Cute,/e sitcute,Animation standard : S'ASSEOIR Cute,Emotes Standard
+,S'ASSEOIR Up,/e situp,Animation standard : S'ASSEOIR Up,Emotes Standard
+,Sitting Smoke & Gun,/e smokengun,Animation standard : Sitting Smoke & Gun,Emotes Standard
+,Smoke And Whiskey,/e smokendrink,Animation standard : Smoke And Whiskey,Emotes Standard
+,Clap COLÈRE,/e clapangry,Animation standard : Clap COLÈRE,Emotes Standard
+,LENT Clap 3,/e slowclap3,Animation standard : LENT Clap 3,Emotes Standard
+,Applaudir,/e clap,Applaudit,Emotes Standard
+,LENT Clap,/e slowclap,Animation standard : LENT Clap,Emotes Standard
+,LENT Clap 2,/e slowclap2,Animation standard : LENT Clap 2,Emotes Standard
+,Smell,/e smell,Animation standard : Smell,Emotes Standard
+,Stick Up,/e stickup,Animation standard : Stick Up,Emotes Standard
+,Stumble,/e stumble,Animation standard : Stumble,Emotes Standard
+,Stunned,/e stunned,Animation standard : Stunned,Emotes Standard
+,Sunbathe - Hand On Head,/e sunbathe,Animation standard : Sunbathe - Hand On Head,Emotes Standard
+,Sunbathe 2 - Hand Over Face,/e sunbathe2,Animation standard : Sunbathe 2 - Hand Over Face,Emotes Standard
+,Sunbathe 3 - Lay On Stomach,/e sunbathe3,Animation standard : Sunbathe 3 - Lay On Stomach,Emotes Standard
+,Sunbathe 4,/e sunbathe4,Animation standard : Sunbathe 4,Emotes Standard
+,Sunbathe 5,/e sunbathe5,Animation standard : Sunbathe 5,Emotes Standard
+,Sunbathe 6,/e sunbathe6,Animation standard : Sunbathe 6,Emotes Standard
+,Sunbathe 7,/e sunbathe7,Animation standard : Sunbathe 7,Emotes Standard
+,T Pose,/e tpose,Animation standard : T Pose,Emotes Standard
+,T Pose 2,/e tpose2,Animation standard : T Pose 2,Emotes Standard
+,PENSER 5,/e think5,Animation standard : PENSER 5,Emotes Standard
+,PENSER,/e think,Animation standard : PENSER,Emotes Standard
+,PENSER 3,/e think3,Animation standard : PENSER 3,Emotes Standard
+,PENSER 2,/e think2,Animation standard : PENSER 2,Emotes Standard
+,Thumbs Up 3,/e thumbsup3,Animation standard : Thumbs Up 3,Emotes Standard
+,Thumbs Up 2,/e thumbsup2,Animation standard : Thumbs Up 2,Emotes Standard
+,Thumbs Up,/e thumbsup,Animation standard : Thumbs Up,Emotes Standard
+,Type,/e type,Animation standard : Type,Emotes Standard
+,Type 2,/e type2,Animation standard : Type 2,Emotes Standard
+,Type 3,/e type3,Animation standard : Type 3,Emotes Standard
+,Type 4,/e type4,Animation standard : Type 4,Emotes Standard
+,Type 5 - Stare,/e type5,Animation standard : Type 5 - Stare,Emotes Standard
+,Warmth,/e warmth,Animation standard : Warmth,Emotes Standard
+,SALUER 4,/e wave4,Animation standard : SALUER 4,Emotes Standard
+,SALUER 2,/e wave2,Animation standard : SALUER 2,Emotes Standard
+,SALUER 3,/e wave3,Animation standard : SALUER 3,Emotes Standard
+,Faire coucou,/e wave,Agite la main pour dire bonjour,Emotes Standard
+,SALUER 5,/e wave5,Animation standard : SALUER 5,Emotes Standard
+,SALUER 6,/e wave6,Animation standard : SALUER 6,Emotes Standard
+,SALUER 7,/e wave7,Animation standard : SALUER 7,Emotes Standard
+,SALUER 8,/e wave8,Animation standard : SALUER 8,Emotes Standard
+,SALUER 9,/e wave9,Animation standard : SALUER 9,Emotes Standard
+,Siffler,/e whistle,Siffle,Emotes Standard
+,Whistle 2,/e whistle2,Animation standard : Whistle 2,Emotes Standard
+,Yeah,/e yeah,Animation standard : Yeah,Emotes Standard
+,Yeah Yeah,/e yeah2,Animation standard : Yeah Yeah,Emotes Standard
+,Yoga 2,/e yoga2,Posture de yoga,Emotes Standard
+,Lift,/e lift,Animation standard : Lift,Emotes Standard
+,LOL,/e lol,Animation standard : LOL,Emotes Standard
+,LOL 2,/e lol2,Animation standard : LOL 2,Emotes Standard
+,Lost & Confused,/e lostconfused,Animation standard : Lost & Confused,Emotes Standard
+,Statue 2,/e statue2,Animation standard : Statue 2,Emotes Standard
+,Statue 3,/e statue3,Animation standard : Statue 3,Emotes Standard
+,Gang Sign,/e gangsign,Animation standard : Gang Sign,Emotes Standard
+,Gang Sign 2,/e gangsign2,Animation standard : Gang Sign 2,Emotes Standard
+,Gang Sign 3,/e gangsign3,Animation standard : Gang Sign 3,Emotes Standard
+,Gang Sign 4,/e gangsign4,Animation standard : Gang Sign 4,Emotes Standard
+,Passout,/e passout,Animation standard : Passout,Emotes Standard
+,Passout 2,/e passout2,Animation standard : Passout 2,Emotes Standard
+,Passout 3,/e passout3,Animation standard : Passout 3,Emotes Standard
+,Passout 4,/e passout4,Animation standard : Passout 4,Emotes Standard
+,Passout 5,/e passout5,Animation standard : Passout 5,Emotes Standard
+,Passout 6,/e passout6,Animation standard : Passout 6,Emotes Standard
+,Passout 7,/e passout7,Animation standard : Passout 7,Emotes Standard
+,Passout 8,/e passout8,Animation standard : Passout 8,Emotes Standard
+,Petting,/e petting,Animation standard : Petting,Emotes Standard
+,Crawl,/e crawl,Animation standard : Crawl,Emotes Standard
+,Flip 2,/e flip2,Animation standard : Flip 2,Emotes Standard
+,Flip,/e flip,Animation standard : Flip,Emotes Standard
+,Slide,/e slide,Animation standard : Slide,Emotes Standard
+,Slide 2,/e slide2,Animation standard : Slide 2,Emotes Standard
+,Slide 3,/e slide3,Animation standard : Slide 3,Emotes Standard
+,Slugger,/e slugger,Animation standard : Slugger,Emotes Standard
+,Flip Off,/e flipoff,Animation standard : Flip Off,Emotes Standard
+,Flip Off 2,/e flipoff2,Animation standard : Flip Off 2,Emotes Standard
+,Bow,/e bow,Animation standard : Bow,Emotes Standard
+,Bow 2,/e bow2,Animation standard : Bow 2,Emotes Standard
+,Key Fob,/e keyfob,Animation standard : Key Fob,Emotes Standard
+,Holster,/e holster,Animation standard : Holster,Emotes Standard
+,Holster 2,/e holster2,Animation standard : Holster 2,Emotes Standard
+,Holster 3,/e holster3,Animation standard : Holster 3,Emotes Standard
+,Holster 4 - Stop,/e holster4,Animation standard : Holster 4 - Stop,Emotes Standard
+,Holster 5 - Stop 2,/e holster5,Animation standard : Holster 5 - Stop 2,Emotes Standard
+,Gifle,/e slap,Donne une gifle,Emotes Partagees
+,Headbutt,/e headbutt,Animation standard : Headbutt,Emotes Standard
+,Fish DANSE,/e fishdance,Animation standard : Fish DANSE,Emotes Standard
+,Peace,/e peace,Animation standard : Peace,Emotes Standard
+,Peace 2,/e peace2,Animation standard : Peace 2,Emotes Standard
+,Peace 3,/e peace3,Animation standard : Peace 3,Emotes Standard
+,Peace 4,/e peace4,Animation standard : Peace 4,Emotes Standard
+,Peace 5,/e peace5,Animation standard : Peace 5,Emotes Standard
+,Peace 6,/e peace6,Animation standard : Peace 6,Emotes Standard
+,Peace 7,/e peace7,Animation standard : Peace 7,Emotes Standard
+,Peace FEMME,/e peacef,Animation standard : Peace FEMME,Emotes Standard
+,CPR,/e cpr,Animation standard : CPR,Emotes Standard
+,CPR 2,/e cpr2,Animation standard : CPR 2,Emotes Standard
+,Ledge,/e ledge,Animation standard : Ledge,Emotes Standard
+,AIR Plane,/e airplane,Animation standard : AIR Plane,Emotes Standard
+,Peek,/e peek,Animation standard : Peek,Emotes Standard
+,Cough,/e cough,Animation standard : Cough,Emotes Standard
+,Stretch,/e stretch,Animation standard : Stretch,Emotes Standard
+,Stretch 2,/e stretch2,Animation standard : Stretch 2,Emotes Standard
+,Stretch 3,/e stretch3,Animation standard : Stretch 3,Emotes Standard
+,Stretch 4,/e stretch4,Animation standard : Stretch 4,Emotes Standard
+,Celebrate,/e celebrate,Animation standard : Celebrate,Emotes Standard
+,Punching,/e punching,Animation standard : Punching,Emotes Standard
+,Punching 2,/e punching2,Animation standard : Punching 2,Emotes Standard
+,Superhero,/e superhero,Animation standard : Superhero,Emotes Standard
+,Superhero 2,/e superhero2,Animation standard : Superhero 2,Emotes Standard
+,Mind Control,/e mindcontrol,Animation standard : Mind Control,Emotes Standard
+,Mind Control 2,/e mindcontrol2,Animation standard : Mind Control 2,Emotes Standard
+,Clown,/e clown,Animation standard : Clown,Emotes Standard
+,Clown 2,/e clown2,Animation standard : Clown 2,Emotes Standard
+,Clown 3,/e clown3,Animation standard : Clown 3,Emotes Standard
+,Clown 4,/e clown4,Animation standard : Clown 4,Emotes Standard
+,Clown 5,/e clown5,Animation standard : Clown 5,Emotes Standard
+,Try Clothes,/e tryclothes,Animation standard : Try Clothes,Emotes Standard
+,Try Clothes 2,/e tryclothes2,Animation standard : Try Clothes 2,Emotes Standard
+,Try Clothes 3,/e tryclothes3,Animation standard : Try Clothes 3,Emotes Standard
+,Try Clothes 4,/e tryclothes4,Animation standard : Try Clothes 4,Emotes Standard
+,Try Clothes 5,/e tryclothes5,Animation standard : Try Clothes 5,Emotes Standard
+,NERVEUX,/e nervous,Animation standard : NERVEUX,Emotes Standard
+,NERVEUX 2,/e nervous2,Animation standard : NERVEUX 2,Emotes Standard
+,NERVEUX 3,/e nervous3,Animation standard : NERVEUX 3,Emotes Standard
+,NERVEUX 4,/e nervous4,Animation standard : NERVEUX 4,Emotes Standard
+,Namaste,/e namaste,Animation standard : Namaste,Emotes Standard
+,Threaten,/e threaten,Animation standard : Threaten,Emotes Standard
+,Appel,/e radio,Parle à la radio,Emotes Standard
+,Earpiece,/e earpiece,Animation standard : Earpiece,Emotes Standard
+,Pull,/e pull,Animation standard : Pull,Emotes Standard
+,Bird,/e bird,Animation standard : Bird,Emotes Standard
+,Chicken,/e chicken,Animation standard : Chicken,Emotes Standard
+,ABOYER,/e bark,Animation standard : ABOYER,Emotes Standard
+,Rabbit,/e rabbit,Animation standard : Rabbit,Emotes Standard
+,Hunched,/e hunched,Animation standard : Hunched,Emotes Standard
+,BOI,/e boi,Animation standard : BOI,Emotes Standard
+,Adjust,/e adjust,Animation standard : Adjust,Emotes Standard
+,Addict,/e addict,Animation standard : Addict,Emotes Standard
+,Mains en l'air,/e handsup,Lève les mains en l'air,Emotes Standard
+,Hands Up 2,/e handsup2,Animation standard : Hands Up 2,Emotes Standard
+,Hands Up 3,/e handsup3,Animation standard : Hands Up 3,Emotes Standard
+,Hands Up 4,/e handsup4,Animation standard : Hands Up 4,Emotes Standard
+,Hands Up 5,/e handsup5,Animation standard : Hands Up 5,Emotes Standard
+,Valet,/e valet,Animation standard : Valet,Emotes Standard
+,Valet 2,/e valet2,Animation standard : Valet 2,Emotes Standard
+,Valet 3,/e valet3,Animation standard : Valet 3,Emotes Standard
+,Tighten (Yoga),/e tighten,Animation standard : Tighten (Yoga),Emotes Standard
+,F Sex Pose,/e fspose,Animation standard : F Sex Pose,Emotes Standard
+,F Sex Pose 2,/e fspose2,Animation standard : F Sex Pose 2,Emotes Standard
+,F Sex Pose 3,/e fspose3,Animation standard : F Sex Pose 3,Emotes Standard
+,Shower Enter FEMME,/e showerf,Animation standard : Shower Enter FEMME,Emotes Standard
+,Shower FEMME,/e showerf2,Animation standard : Shower FEMME,Emotes Standard
+,Shower FEMME 2,/e showerf3,Animation standard : Shower FEMME 2,Emotes Standard
+,Shower Enter HOMME,/e showerm,Animation standard : Shower Enter HOMME,Emotes Standard
+,Shower HOMME 2,/e showerm2,Animation standard : Shower HOMME 2,Emotes Standard
+,Shower HOMME 3,/e showerm3,Animation standard : Shower HOMME 3,Emotes Standard
+,Shower HOMME 4,/e showerm4,Animation standard : Shower HOMME 4,Emotes Standard
+,Picklock,/e picklock,Animation standard : Picklock,Emotes Standard
+,NETTOYER Them Filthy Hands,/e cleanhands,Animation standard : NETTOYER Them Filthy Hands,Emotes Standard
+,NETTOYER Your Face,/e cleanface,Animation standard : NETTOYER Your Face,Emotes Standard
+,Buzz Door,/e buzz,Animation standard : Buzz Door,Emotes Standard
+,Grieve The MORT,/e grieve,Animation standard : Grieve The MORT,Emotes Standard
+,Respect HOMME,/e respect,Animation standard : Respect HOMME,Emotes Standard
+,Respect FEMME,/e respectf,Animation standard : Respect FEMME,Emotes Standard
+,Bang Bang,/e bang,Animation standard : Bang Bang,Emotes Standard
+,Check Out Â· FEMME,/e checkcar,Animation standard : Check Out Â· FEMME,Emotes Standard
+,Check Out 2 Â· HOMME,/e checkcar2,Animation standard : Check Out 2 Â· HOMME,Emotes Standard
+,Show Boobs,/e showboobs,Animation standard : Show Boobs,Emotes Standard
+,Show Boobs 2,/e showboobs2,Animation standard : Show Boobs 2,Emotes Standard
+,Watch STRIP-TEASEUR,/e watchstripper,Animation standard : Watch STRIP-TEASEUR,Emotes Standard
+,Heart Hands,/e hhands,Animation standard : Heart Hands,Emotes Standard
+,Hands in pockets (Hoodie),/e pockets,Animation standard : Hands in pockets (Hoodie),Emotes Standard
+,Cute Pose FEMME,/e posecutef,Animation standard : Cute Pose FEMME,Emotes Standard
+,Cute Pose FEMME 2,/e posecutef2,Animation standard : Cute Pose FEMME 2,Emotes Standard
+,Cute Pose FEMME 3,/e posecutef3,Animation standard : Cute Pose FEMME 3,Emotes Standard
+,Cute Pose FEMME 4,/e posecutef4,Animation standard : Cute Pose FEMME 4,Emotes Standard
+,Cute Pose HOMME,/e posecutem,Animation standard : Cute Pose HOMME,Emotes Standard
+,Check Watch,/e checkwatch,Animation standard : Check Watch,Emotes Standard
+,URINER (HOMME),/e pee,Animation standard : URINER (HOMME),Emotes Standard
+,URINER 2 (HOMME),/e pee2,Animation standard : URINER 2 (HOMME),Emotes Standard
+,URINER 3 Static (HOMME),/e pee3,Animation standard : URINER 3 Static (HOMME),Emotes Standard
+,Hump,/e hump,Animation standard : Hump,Emotes Standard
+,Wank,/e wank,Animation standard : Wank,Emotes Standard
+,Wank 2,/e wank2,Animation standard : Wank 2,Emotes Standard
+,Wank 3,/e wank3,Animation standard : Wank 3,Emotes Standard
+,Wank 4,/e wank4,Animation standard : Wank 4,Emotes Standard
+,Wank 5,/e wank5,Animation standard : Wank 5,Emotes Standard
+,Call CHIEN,/e calldog,Animation standard : Call CHIEN,Emotes Standard
+,Call CHIEN - DROITE,/e calldogr,Animation standard : Call CHIEN - DROITE,Emotes Standard
+,Call CHIEN - GAUCHE,/e calldogl,Animation standard : Call CHIEN - GAUCHE,Emotes Standard
+,Block Face,/e block,Animation standard : Block Face,Emotes Standard
+,POLICE Crowd,/e policecrowd,Animation standard : POLICE Crowd,Emotes Standard
+,POLICE Crowd 2,/e policecrowd2,Animation standard : POLICE Crowd 2,Emotes Standard
+,CÂLIN CHIEN,/e k9pose,Animation standard : CÂLIN CHIEN,Emotes Standard
+,Blow Snot,/e snot,Animation standard : Blow Snot,Emotes Standard
+,Scratch Balls,/e scratch,Animation standard : Scratch Balls,Emotes Standard
+,Car Taunt,/e cartaunt,Animation standard : Car Taunt,Emotes Standard
+,Car Taunt 2,/e cartauntb,Animation standard : Car Taunt 2,Emotes Standard
+,Car Taunt 3,/e cartauntc,Animation standard : Car Taunt 3,Emotes Standard
+,Car Taunt 4,/e cartauntd,Animation standard : Car Taunt 4,Emotes Standard
+,Car Taunt 5,/e cartaunte,Animation standard : Car Taunt 5,Emotes Standard
+,Car Taunt 6,/e cartauntf,Animation standard : Car Taunt 6,Emotes Standard
+,Car Taunt 7,/e cartauntg,Animation standard : Car Taunt 7,Emotes Standard
+,Car Taunt 8,/e cartaunth,Animation standard : Car Taunt 8,Emotes Standard
+,Car Taunt 9,/e cartaunti,Animation standard : Car Taunt 9,Emotes Standard
+,Car Taunt 10,/e cartauntj,Animation standard : Car Taunt 10,Emotes Standard
+,Car Taunt 11,/e cartauntk,Animation standard : Car Taunt 11,Emotes Standard
+,Car Taunt 12,/e cartauntl,Animation standard : Car Taunt 12,Emotes Standard
+,Car Taunt 13,/e cartauntm,Animation standard : Car Taunt 13,Emotes Standard
+,Car Taunt 14,/e cartauntn,Animation standard : Car Taunt 14,Emotes Standard
+,Flex 2,/e flex2,Animation standard : Flex 2,Emotes Standard
+,Gym,/e gym,Fait de l'exercice,Emotes Standard
+,Gym - Crunches,/e gym2,Animation standard : Gym - Crunches,Emotes Standard
+,Gym - Jumping,/e gym3,Animation standard : Gym - Jumping,Emotes Standard
+,Gym - Jumping Jacks,/e gym4,Animation standard : Gym - Jumping Jacks,Emotes Standard
+,Gym - S'ASSEOIR Up,/e gym5,Animation standard : Gym - S'ASSEOIR Up,Emotes Standard
+,Gym Pose,/e gympose,Animation standard : Gym Pose,Emotes Standard
+,Gym Pose 2 - One Handed Push Up,/e gympose2,Animation standard : Gym Pose 2 - One Handed Push Up,Emotes Standard
+,Gym Pose 3 - Planking Pose,/e gympose3,Animation standard : Gym Pose 3 - Planking Pose,Emotes Standard
+,Gym Pose 4 - S'ASSEOIR Ups Pose,/e gympose4,Animation standard : Gym Pose 4 - S'ASSEOIR Ups Pose,Emotes Standard
+,Karaté,/e karate,Posture de karaté,Emotes Standard
+,Karate 2,/e karate2,Animation standard : Karate 2,Emotes Standard
+,Cut Throat,/e cutthroat,Animation standard : Cut Throat,Emotes Standard
+,Cut Throat 2,/e cutthroat2,Animation standard : Cut Throat 2,Emotes Standard
+,Mind Blown,/e mindblown,Animation standard : Mind Blown,Emotes Standard
+,Mind Blown 2,/e mindblown2,Animation standard : Mind Blown 2,Emotes Standard
+,Boxe,/e boxing,Fait de la boxe,Emotes Standard
+,Boxing 2,/e boxing2,Animation standard : Boxing 2,Emotes Standard
+,Boxing 3,/e boxing3,Animation standard : Boxing 3,Emotes Standard
+,Capoeira,/e capoeira,Animation standard : Capoeira,Emotes Standard
+,Capoeira 2,/e capoeira2,Animation standard : Capoeira 2,Emotes Standard
+,Stink,/e stink,Animation standard : Stink,Emotes Standard
+,Tai chi,/e taichi,Animation standard : Tai chi,Emotes Standard
+,Tai chi - Awkward,/e taichi2,Animation standard : Tai chi - Awkward,Emotes Standard
+,PENSER 4,/e think4,Animation standard : PENSER 4,Emotes Standard
+,Adjust Tie,/e adjusttie,Animation standard : Adjust Tie,Emotes Standard
+,Shaka 'Hang Loose,/e shaka,Animation standard : Shaka 'Hang Loose,Emotes Standard
+,Shaka 'Hang Loose DÉCONTRACTÉ,/e shaka2,Animation standard : Shaka 'Hang Loose DÉCONTRACTÉ,Emotes Standard
+,Relax,/e relax,Animation standard : Relax,Emotes Standard
+,Relax 2,/e relax2,Animation standard : Relax 2,Emotes Standard
+,UwU,/e uwu,Animation standard : UwU,Emotes Standard
+,Dab,/e dab,Fait un dab,Emotes Standard
+,SEXY Pose,/e sexypose,Animation standard : SEXY Pose,Emotes Standard
+,SEXY Pose 2,/e sexypose2,Animation standard : SEXY Pose 2,Emotes Standard
+,SEXY Pose 3,/e sexypose3,Animation standard : SEXY Pose 3,Emotes Standard
+,SEXY Pose 4,/e sexypose4,Animation standard : SEXY Pose 4,Emotes Standard
+,SEXY Pose 5,/e sexypose5,Animation standard : SEXY Pose 5,Emotes Standard
+,SEXY Pose 6,/e sexypose6,Animation standard : SEXY Pose 6,Emotes Standard
+,SEXY Pose 7,/e sexypose7,Animation standard : SEXY Pose 7,Emotes Standard
+,Laying Down SEXY,/e laydownsexy,Animation standard : Laying Down SEXY,Emotes Standard
+,Model Pose SEXY,/e model,Animation standard : Model Pose SEXY,Emotes Standard
+,Model Pose 2,/e model2,Animation standard : Model Pose 2,Emotes Standard
+,Model Pose 3,/e model3,Animation standard : Model Pose 3,Emotes Standard
+,Lay & PLEURER,/e layncry,Animation standard : Lay & PLEURER,Emotes Standard
+,Lay & PLEURER 2,/e layncry2,Animation standard : Lay & PLEURER 2,Emotes Standard
+,Lay & PLEURER 3,/e layncry3,Animation standard : Lay & PLEURER 3,Emotes Standard
+,Lay & PLEURER 4,/e layncry4,Animation standard : Lay & PLEURER 4,Emotes Standard
+,Lay & PLEURER 5,/e layncry5,Animation standard : Lay & PLEURER 5,Emotes Standard
+,Lay & PLEURER 6,/e layncry6,Animation standard : Lay & PLEURER 6,Emotes Standard
+,Lay & PLEURER 7,/e layncry7,Animation standard : Lay & PLEURER 7,Emotes Standard
+,Lay & PLEURER 8,/e layncry8,Animation standard : Lay & PLEURER 8,Emotes Standard
+,ARMÉE 1,/e army1,Animation standard : ARMÉE 1,Emotes Standard
+,ARMÉE 1 GAUCHE,/e army1l,Animation standard : ARMÉE 1 GAUCHE,Emotes Standard
+,ARMÉE 1 DROITE,/e army1p,Animation standard : ARMÉE 1 DROITE,Emotes Standard
+,ARMÉE 2,/e army2,Animation standard : ARMÉE 2,Emotes Standard
+,ARMÉE 2 GAUCHE,/e army2l,Animation standard : ARMÉE 2 GAUCHE,Emotes Standard
+,ARMÉE 2 DROITE,/e army2p,Animation standard : ARMÉE 2 DROITE,Emotes Standard
+,Airforce - At Ease,/e airforce01,Animation standard : Airforce - At Ease,Emotes Standard
+,Airforce - Attention,/e airforce02,Animation standard : Airforce - Attention,Emotes Standard
+,Airforce - Parade Rest,/e airforce03,Animation standard : Airforce - Parade Rest,Emotes Standard
+,Airforce - SALUT,/e airforce04,Animation standard : Airforce - SALUT,Emotes Standard
+,ZOMBIE,/e zombiewalk,Marche comme un zombie,Emotes Standard
+,ZOMBIE Walk 2,/e zombiewalk2,Animation standard : ZOMBIE Walk 2,Emotes Standard
+,ZOMBIE Walk 3,/e zombiewalk3,Animation standard : ZOMBIE Walk 3,Emotes Standard
+,ZOMBIE Run - Circle,/e zombiewalk4,Animation standard : ZOMBIE Run - Circle,Emotes Standard
+,ZOMBIE Agony,/e zombieagony,Animation standard : ZOMBIE Agony,Emotes Standard
+,ZOMBIE Scream,/e zombiescream,Animation standard : ZOMBIE Scream,Emotes Standard
+,ZOMBIE Crawl,/e zombiecrawl,Animation standard : ZOMBIE Crawl,Emotes Standard
+,ZOMBIE Swipe,/e zombieswipe,Animation standard : ZOMBIE Swipe,Emotes Standard
+,ZOMBIE Swipe 2,/e zombieswipe2,Animation standard : ZOMBIE Swipe 2,Emotes Standard
+,ZOMBIE Swipe 3,/e zombieswipe3,Animation standard : ZOMBIE Swipe 3,Emotes Standard
+,Lay SEXY,/e laysexy,Animation standard : Lay SEXY,Emotes Standard
+,Rifle Pose,/e gungirl1,Animation standard : Rifle Pose,Emotes Standard
+,TENIR Vest,/e vest,Animation standard : TENIR Vest,Emotes Standard
+,TENIR Vest 2,/e vest2,Animation standard : TENIR Vest 2,Emotes Standard
+,TENIR Vest 3,/e vest3,Animation standard : TENIR Vest 3,Emotes Standard
+,TENIR Vest 4,/e vest4,Animation standard : TENIR Vest 4,Emotes Standard
+,TENIR Vest 5,/e vest5,Animation standard : TENIR Vest 5,Emotes Standard
+,TENIR Vest 6,/e vest6,Animation standard : TENIR Vest 6,Emotes Standard
+,Kick,/e kick,Animation standard : Kick,Emotes Standard
+,Kick 2,/e kick2,Animation standard : Kick 2,Emotes Standard
+,Kick 3,/e kick3,Animation standard : Kick 3,Emotes Standard
+,Cross hands,/e crosshands,Animation standard : Cross hands,Emotes Standard
+,ASL Yes ðŸ‡ºðŸ‡¸,/e aslyes,Animation standard : ASL Yes ðŸ‡ºðŸ‡¸,Emotes Standard
+,ASL No ðŸ‡ºðŸ‡¸,/e aslno,Animation standard : ASL No ðŸ‡ºðŸ‡¸,Emotes Standard
+,ASL I Am Good ðŸ‡ºðŸ‡¸,/e aslimgood,Animation standard : ASL I Am Good ðŸ‡ºðŸ‡¸,Emotes Standard
+,ASL See Ya ðŸ‡ºðŸ‡¸,/e aslcya,Animation standard : ASL See Ya ðŸ‡ºðŸ‡¸,Emotes Standard
+,ASL What ðŸ‡ºðŸ‡¸,/e aslwhat,Animation standard : ASL What ðŸ‡ºðŸ‡¸,Emotes Standard
+,Hide a gun,/e hidegun,Animation standard : Hide a gun,Emotes Standard
+,FEMME Pose A,/e femaleposea,Animation standard : FEMME Pose A,Emotes Standard
+,FEMME Adorable 1,/e femaleadorable1,Animation standard : FEMME Adorable 1,Emotes Standard
+,FEMME Adorable 2,/e femaleadorable2,Animation standard : FEMME Adorable 2,Emotes Standard
+,FEMME Pose B,/e femaleposeb,Animation standard : FEMME Pose B,Emotes Standard
+,FEMME Pose C,/e femaleposec,Animation standard : FEMME Pose C,Emotes Standard
+,FEMME Pose D,/e femaleposed,Animation standard : FEMME Pose D,Emotes Standard
+,FEMME Pose E,/e femaleposee,Animation standard : FEMME Pose E,Emotes Standard
+,FEMME Pose F,/e femaleposef,Animation standard : FEMME Pose F,Emotes Standard
+,FEMME Pose G,/e femaleposeg,Animation standard : FEMME Pose G,Emotes Standard
+,FEMME Pose H,/e femaleposeh,Animation standard : FEMME Pose H,Emotes Standard
+,FEMME Pose I,/e femaleposei,Animation standard : FEMME Pose I,Emotes Standard
+,FEMME Pose J,/e femaleposej,Animation standard : FEMME Pose J,Emotes Standard
+,FEMME Pose K,/e femaleposek,Animation standard : FEMME Pose K,Emotes Standard
+,FEMME Pose L,/e femaleposel,Animation standard : FEMME Pose L,Emotes Standard
+,FEMME Pose M,/e femaleposem,Animation standard : FEMME Pose M,Emotes Standard
+,FEMME Pose N,/e femaleposen,Animation standard : FEMME Pose N,Emotes Standard
+,FEMME Pose O,/e femaleposeo,Animation standard : FEMME Pose O,Emotes Standard
+,FEMME Pose P,/e femaleposep,Animation standard : FEMME Pose P,Emotes Standard
+,FEMME Pose R,/e femaleposer,Animation standard : FEMME Pose R,Emotes Standard
+,FEMME Pose S,/e femaleposes,Animation standard : FEMME Pose S,Emotes Standard
+,FEMME Pose T,/e femaleposet,Animation standard : FEMME Pose T,Emotes Standard
+,FEMME Pose U,/e femaleposeu,Animation standard : FEMME Pose U,Emotes Standard
+,FEMME Pose V,/e femaleposev,Animation standard : FEMME Pose V,Emotes Standard
+,FEMME Pose W,/e femaleposew,Animation standard : FEMME Pose W,Emotes Standard
+,FEMME Pose X,/e femaleposex,Animation standard : FEMME Pose X,Emotes Standard
+,FEMME Pose Y,/e femaleposey,Animation standard : FEMME Pose Y,Emotes Standard
+,FEMME Pose Z,/e femaleposez,Animation standard : FEMME Pose Z,Emotes Standard
+,HOMME Pose A,/e maleposea,Animation standard : HOMME Pose A,Emotes Standard
+,HOMME Pose B,/e maleposeb,Animation standard : HOMME Pose B,Emotes Standard
+,HOMME Pose C,/e maleposec,Animation standard : HOMME Pose C,Emotes Standard
+,HOMME Pose D,/e maleposed,Animation standard : HOMME Pose D,Emotes Standard
+,HOMME Pose E,/e maleposee,Animation standard : HOMME Pose E,Emotes Standard
+,HOMME Pose F,/e maleposef,Animation standard : HOMME Pose F,Emotes Standard
+,HOMME Pose E1,/e maleposee1,Animation standard : HOMME Pose E1,Emotes Standard
+,HOMME Pose F1,/e maleposef1,Animation standard : HOMME Pose F1,Emotes Standard
+,HOMME Pose G,/e maleposeg,Animation standard : HOMME Pose G,Emotes Standard
+,HOMME Pose H,/e maleposeh,Animation standard : HOMME Pose H,Emotes Standard
+,HOMME Pose I,/e maleposei,Animation standard : HOMME Pose I,Emotes Standard
+,HOMME Pose Tie,/e maleposetie,Animation standard : HOMME Pose Tie,Emotes Standard
+,HOMME Cross Arms,/e malecrossarms,Animation standard : HOMME Cross Arms,Emotes Standard
+,HOMME Middle Finger,/e malemiddlefinger,Animation standard : HOMME Middle Finger,Emotes Standard
+,HOMME Fist Face,/e malefistface,Animation standard : HOMME Fist Face,Emotes Standard
+,HOMME Pose 4,/e malepose4,Animation standard : HOMME Pose 4,Emotes Standard
+,HOMME Gun Pose 1,/e malegunpose1,Animation standard : HOMME Gun Pose 1,Emotes Standard
+,HOMME Pose 5,/e malepose5,Animation standard : HOMME Pose 5,Emotes Standard
+,HOMME Pose 3,/e malepose3,Animation standard : HOMME Pose 3,Emotes Standard
+,HOMME Pose 2,/e malepose2,Animation standard : HOMME Pose 2,Emotes Standard
+,HOMME Pose 1,/e malepose1,Animation standard : HOMME Pose 1,Emotes Standard
+,HOMME Shoe Check Pose,/e maleshoecheck,Animation standard : HOMME Shoe Check Pose,Emotes Standard
+,HOMME Gang Pose,/e malegangpose,Animation standard : HOMME Gang Pose,Emotes Standard
+,Illuminati Hand Sign,/e illuminati,Animation standard : Illuminati Hand Sign,Emotes Standard
+,Illuminati Hand Sign 2,/e illuminati2,Animation standard : Illuminati Hand Sign 2,Emotes Standard
+,Illuminati Hand Sign 3,/e illuminati3,Animation standard : Illuminati Hand Sign 3,Emotes Standard
+,Gun POINTER - Robbery,/e gunpoint,Animation standard : Gun POINTER - Robbery,Emotes Standard
+,Baddie Peace Pose,/e baddiepeace,Animation standard : Baddie Peace Pose,Emotes Standard
+,Baddie Bendova Pose,/e baddiebendova,Animation standard : Baddie Bendova Pose,Emotes Standard
+,Baddie Nail Pose,/e baddienailpose,Animation standard : Baddie Nail Pose,Emotes Standard
+,Aphrodite Pose,/e aphroditepose,Animation standard : Aphrodite Pose,Emotes Standard
+,Aphrodite Pose 2,/e aphroditepose2,Animation standard : Aphrodite Pose 2,Emotes Standard
+,Aphrodite Pose 3,/e aphroditepose3,Animation standard : Aphrodite Pose 3,Emotes Standard
+,Football Back Middle,/e pfootball1,Animation standard : Football Back Middle,Emotes Standard
+,Football Back DROITE,/e pfootball2,Animation standard : Football Back DROITE,Emotes Standard
+,Football Front DROITE,/e pfootball3,Animation standard : Football Front DROITE,Emotes Standard
+,Football Front Middle,/e pfootball4,Animation standard : Football Front Middle,Emotes Standard
+,Football Front GAUCHE,/e pfootball5,Animation standard : Football Front GAUCHE,Emotes Standard
+,Football Back GAUCHE,/e pfootball6,Animation standard : Football Back GAUCHE,Emotes Standard
+,Islam Pray - Qiyam Sadl,/e islampray1,Animation standard : Islam Pray - Qiyam Sadl,Emotes Standard
+,Islam Pray - Takbir,/e islampray2,Animation standard : Islam Pray - Takbir,Emotes Standard
+,Islam Pray - Qiyam Qabd,/e islampray3,Animation standard : Islam Pray - Qiyam Qabd,Emotes Standard
+,Islam Pray - Ruku,/e islampray4,Animation standard : Islam Pray - Ruku,Emotes Standard
+,Islam Pray - Sujud 1,/e islampray5,Animation standard : Islam Pray - Sujud 1,Emotes Standard
+,Islam Pray - Julus,/e islampray6,Animation standard : Islam Pray - Julus,Emotes Standard
+,Islam Pray - Tasleem,/e islampray7,Animation standard : Islam Pray - Tasleem,Emotes Standard
+,Islam Pray - Tasleem 2,/e islampray8,Animation standard : Islam Pray - Tasleem 2,Emotes Standard
+,Islam Pray - tashahhud,/e islampray9,Animation standard : Islam Pray - tashahhud,Emotes Standard
+,Islam Pray - Tasleem 3,/e islampray10,Animation standard : Islam Pray - Tasleem 3,Emotes Standard
+,Islam Pray - Julus 2,/e islampray11,Animation standard : Islam Pray - Julus 2,Emotes Standard
+,Islam Pray - Julus 3,/e islampray12,Animation standard : Islam Pray - Julus 3,Emotes Standard
+,Islam Pray - Sujud 2,/e islampray13,Animation standard : Islam Pray - Sujud 2,Emotes Standard
+,Jewish Pray,/e jewishpray,Animation standard : Jewish Pray,Emotes Standard
+,Jewish Pray 2,/e jewishpray2,Animation standard : Jewish Pray 2,Emotes Standard
+,Christian Pray,/e christianpray,Animation standard : Christian Pray,Emotes Standard
+,Christian Pray 2,/e christianpray2,Animation standard : Christian Pray 2,Emotes Standard
+,Christian Pray 3,/e christianpray3,Animation standard : Christian Pray 3,Emotes Standard
+,Christian Pray 4,/e christianpray4,Animation standard : Christian Pray 4,Emotes Standard
+,Christian Pray 5,/e christianpray5,Animation standard : Christian Pray 5,Emotes Standard
+,Christian Pray 6,/e christianpray6,Animation standard : Christian Pray 6,Emotes Standard
+,Parapluie,/e umbrella,Ouvre et tient un parapluie,Emotes avec Accessoires
+,Parapluie 2 - Épaule Droite,/e umbrella2,Animation avec accessoire : Parapluie 2 - Épaule Droite,Emotes avec Accessoires
+,Parapluie 3 - Sous la Pluie,/e umbrella3,Animation avec accessoire : Parapluie 3 - Sous la Pluie,Emotes avec Accessoires
+,Parapluie 4 - Main Gauche,/e umbrella4,Animation avec accessoire : Parapluie 4 - Main Gauche,Emotes avec Accessoires
+,Bloc-notes,/e notepad,Prend des notes sur un carnet,Emotes avec Accessoires
+,Boîte,/e box,Porte une boîte,Emotes avec Accessoires
+,Cadeau,/e gift,Offre un cadeau,Emotes avec Accessoires
+,CADEAU 2,/e gift2,Animation avec accessoire : CADEAU 2,Emotes avec Accessoires
+,Mallet,/e mallet,Animation avec accessoire : Mallet,Emotes avec Accessoires
+,Cranial Saw,/e cranialsaw,Animation avec accessoire : Cranial Saw,Emotes avec Accessoires
+,Nail Gun,/e nailgun,Animation avec accessoire : Nail Gun,Emotes avec Accessoires
+,Firefighter K12 Saw,/e k12saw,Animation avec accessoire : Firefighter K12 Saw,Emotes avec Accessoires
+,Firefighter Extinguisher,/e carryextinguisher,Animation avec accessoire : Firefighter Extinguisher,Emotes avec Accessoires
+,Firefighter Unmask,/e maskup,Animation avec accessoire : Firefighter Unmask,Emotes avec Accessoires
+,Firefighter Mask,/e maskdown,Animation avec accessoire : Firefighter Mask,Emotes avec Accessoires
+,Take Off Mask,/e masktakeoff,Animation avec accessoire : Take Off Mask,Emotes avec Accessoires
+,Firefighter Adjust Tank / Bag,/e adjustbag,Animation avec accessoire : Firefighter Adjust Tank / Bag,Emotes avec Accessoires
+,Firefighter Pump PSI,/e adjustpanel,Animation avec accessoire : Firefighter Pump PSI,Emotes avec Accessoires
+,Baton Twirl,/e batontwirl,Animation avec accessoire : Baton Twirl,Emotes avec Accessoires
+,Gâteau,/e cake,Tient un gâteau,Emotes avec Accessoires
+,BÉBÉ GÂTEAU,/e cake2,Animation avec accessoire : BÉBÉ GÂTEAU,Emotes avec Accessoires
+,Casino GÂTEAU,/e cake3,Animation avec accessoire : Casino GÂTEAU,Emotes avec Accessoires
+,Love GÂTEAU,/e cake4,Animation avec accessoire : Love GÂTEAU,Emotes avec Accessoires
+,Unicorn GÂTEAU,/e cake5,Animation avec accessoire : Unicorn GÂTEAU,Emotes avec Accessoires
+,Pride GÂTEAU,/e cake6,Animation avec accessoire : Pride GÂTEAU,Emotes avec Accessoires
+,Chocolate Mud GÂTEAU,/e cake7,Animation avec accessoire : Chocolate Mud GÂTEAU,Emotes avec Accessoires
+,GÂTEAU Waiter - Birthday,/e cakew,Animation avec accessoire : GÂTEAU Waiter - Birthday,Emotes avec Accessoires
+,GÂTEAU Waiter - BÉBÉ,/e cakew2,Animation avec accessoire : GÂTEAU Waiter - BÉBÉ,Emotes avec Accessoires
+,GÂTEAU Waiter - Casino,/e cakew3,Animation avec accessoire : GÂTEAU Waiter - Casino,Emotes avec Accessoires
+,GÂTEAU Waiter - Love,/e cakew4,Animation avec accessoire : GÂTEAU Waiter - Love,Emotes avec Accessoires
+,GÂTEAU Waiter - Unicorn,/e cakew5,Animation avec accessoire : GÂTEAU Waiter - Unicorn,Emotes avec Accessoires
+,GÂTEAU Waiter - Pride,/e cakew6,Animation avec accessoire : GÂTEAU Waiter - Pride,Emotes avec Accessoires
+,GÂTEAU Waiter - Chocolate Mud,/e cakew7,Animation avec accessoire : GÂTEAU Waiter - Chocolate Mud,Emotes avec Accessoires
+,Rose,/e rose,Tient une rose,Emotes avec Accessoires
+,Seringue,/e syringe,Tient une seringue,Emotes avec Accessoires
+,Scalpel,/e scalpel,Animation avec accessoire : Scalpel,Emotes avec Accessoires
+,Bonesaw,/e bonesaw,Animation avec accessoire : Bonesaw,Emotes avec Accessoires
+,Vulture,/e vulture,Animation avec accessoire : Vulture,Emotes avec Accessoires
+,Stick Butterfly,/e stickbutterfly,Animation avec accessoire : Stick Butterfly,Emotes avec Accessoires
+,Stick Hummingbird,/e stickhummingbird,Animation avec accessoire : Stick Hummingbird,Emotes avec Accessoires
+,Billet,/e dollar,Tient un billet,Emotes avec Accessoires
+,Ballon,/e balloon,Tient un ballon,Emotes avec Accessoires
+,Balloon 2 - Pride,/e balloon2,Animation avec accessoire : Balloon 2 - Pride,Emotes avec Accessoires
+,Smoke 2,/e smoke2,Animation avec accessoire : Smoke 2,Emotes avec Accessoires
+,Smoke 3,/e smoke3,Animation avec accessoire : Smoke 3,Emotes avec Accessoires
+,Smoke 4,/e smoke4,Animation avec accessoire : Smoke 4,Emotes avec Accessoires
+,Smoke 5,/e smoke5,Animation avec accessoire : Smoke 5,Emotes avec Accessoires
+,Smoke 6,/e smoke6,Animation avec accessoire : Smoke 6,Emotes avec Accessoires
+,Vapoteuse,/e vape,Vapote,Emotes avec Accessoires
+,Vape 2,/e vape2,Animation avec accessoire : Vape 2,Emotes avec Accessoires
+,Bong,/e bong,Animation avec accessoire : Bong,Emotes avec Accessoires
+,Bong 2,/e bong2,Animation avec accessoire : Bong 2,Emotes avec Accessoires
+,Bong 3 - S'ASSEOIR & Rip,/e bong3,Animation avec accessoire : Bong 3 - S'ASSEOIR & Rip,Emotes avec Accessoires
+,Bong 4 - S'ASSEOIR & Rip Purple,/e bong4,Animation avec accessoire : Bong 4 - S'ASSEOIR & Rip Purple,Emotes avec Accessoires
+,Pass The Blunt,/e joint2,Animation avec accessoire : Pass The Blunt,Emotes avec Accessoires
+,Pêche,/e fishing1,Pêche à la ligne,Emotes avec Accessoires
+,Fishing 2,/e fishing2,Animation avec accessoire : Fishing 2,Emotes avec Accessoires
+,Fishing 3,/e fishing3,Animation avec accessoire : Fishing 3,Emotes avec Accessoires
+,Ice Fishing,/e icefishing,Animation avec accessoire : Ice Fishing,Emotes avec Accessoires
+,Ice Fishing 2,/e icefishing2,Animation avec accessoire : Ice Fishing 2,Emotes avec Accessoires
+,Valise,/e suitcase,Porte une valise,Emotes avec Accessoires
+,Suitcase 2,/e suitcase2,Animation avec accessoire : Suitcase 2,Emotes avec Accessoires
+,Boombox,/e boombox,Porte une boombox,Emotes avec Accessoires
+,Boombox 2,/e boombox2,Animation avec accessoire : Boombox 2,Emotes avec Accessoires
+,Toolbox,/e toolbox,Animation avec accessoire : Toolbox,Emotes avec Accessoires
+,Toolbox 2,/e toolbox2,Animation avec accessoire : Toolbox 2,Emotes avec Accessoires
+,Toolbox 3,/e toolbox3,Animation avec accessoire : Toolbox 3,Emotes avec Accessoires
+,Toolbox 4,/e toolbox4,Animation avec accessoire : Toolbox 4,Emotes avec Accessoires
+,Cash BOÎTE,/e cashbox,Animation avec accessoire : Cash BOÎTE,Emotes avec Accessoires
+,Garbage Bag,/e gbag,Animation avec accessoire : Garbage Bag,Emotes avec Accessoires
+,BIÈRE BOÎTE 1,/e beerbox,Animation avec accessoire : BIÈRE BOÎTE 1,Emotes avec Accessoires
+,BIÈRE BOÎTE 2,/e beerbox2,Animation avec accessoire : BIÈRE BOÎTE 2,Emotes avec Accessoires
+,BIÈRE BOÎTE 3,/e beerbox3,Animation avec accessoire : BIÈRE BOÎTE 3,Emotes avec Accessoires
+,BIÈRE BOÎTE 4,/e beerbox4,Animation avec accessoire : BIÈRE BOÎTE 4,Emotes avec Accessoires
+,Mugshot,/e mugshot,Animation avec accessoire : Mugshot,Emotes avec Accessoires
+,Café,/e coffee,Boit un gobelet de café,Emotes avec Accessoires
+,CAFÉ TÉLÉPHONE Call,/e coffeecall,Animation avec accessoire : CAFÉ TÉLÉPHONE Call,Emotes avec Accessoires
+,Whiskey,/e whiskey,Animation avec accessoire : Whiskey,Emotes avec Accessoires
+,Whiskey Bottle,/e whiskeyb,Animation avec accessoire : Whiskey Bottle,Emotes avec Accessoires
+,Pour Shot - Whiskey,/e whiskeybartender,Animation avec accessoire : Pour Shot - Whiskey,Emotes avec Accessoires
+,Give BOISSON - BIÈRE,/e givedrink,Animation avec accessoire : Give BOISSON - BIÈRE,Emotes avec Accessoires
+,Give BOISSON - BIÈRE In Bag,/e givedrink2,Animation avec accessoire : Give BOISSON - BIÈRE In Bag,Emotes avec Accessoires
+,Give BOISSON - BIÈRE Can,/e givedrink3,Animation avec accessoire : Give BOISSON - BIÈRE Can,Emotes avec Accessoires
+,Bière,/e beer,Boit une bière,Emotes avec Accessoires
+,BIÈRE 2,/e beer2,Animation avec accessoire : BIÈRE 2,Emotes avec Accessoires
+,BIÈRE 3,/e beer3,Animation avec accessoire : BIÈRE 3,Emotes avec Accessoires
+,BIÈRE 4 - Pour One Out For The Homies,/e beer4,Animation avec accessoire : BIÈRE 4 - Pour One Out For The Homies,Emotes avec Accessoires
+,BIÈRE 5,/e beer5,Animation avec accessoire : BIÈRE 5,Emotes avec Accessoires
+,Whiskey Bottle 2,/e whiskeyb2,Animation avec accessoire : Whiskey Bottle 2,Emotes avec Accessoires
+,Whiskey Bottle 3,/e whiskeyb3,Animation avec accessoire : Whiskey Bottle 3,Emotes avec Accessoires
+,BIÈRE FEMME,/e beerf,Animation avec accessoire : BIÈRE FEMME,Emotes avec Accessoires
+,BIÈRE Can,/e beercan,Animation avec accessoire : BIÈRE Can,Emotes avec Accessoires
+,BIÈRE Can 2,/e beercan2,Animation avec accessoire : BIÈRE Can 2,Emotes avec Accessoires
+,BIÈRE Can 3,/e beercan3,Animation avec accessoire : BIÈRE Can 3,Emotes avec Accessoires
+,Vin,/e wine2,Boit du vin,Emotes avec Accessoires
+,BIÈRE FEMME 3,/e beerf3,Animation avec accessoire : BIÈRE FEMME 3,Emotes avec Accessoires
+,BIÈRE FEMME 4,/e beerf4,Animation avec accessoire : BIÈRE FEMME 4,Emotes avec Accessoires
+,BIÈRE FEMME 5,/e beerf5,Animation avec accessoire : BIÈRE FEMME 5,Emotes avec Accessoires
+,Wine 3 - Bottle,/e wine3,Animation avec accessoire : Wine 3 - Bottle,Emotes avec Accessoires
+,Cup,/e cup,Animation avec accessoire : Cup,Emotes avec Accessoires
+,Pomme,/e apple,Mange une pomme,Emotes avec Accessoires
+,Taco,/e taco,Mange un taco,Emotes avec Accessoires
+,Hotdog,/e hotdog,Mange un hotdog,Emotes avec Accessoires
+,Bagel,/e bagel,Animation avec accessoire : Bagel,Emotes avec Accessoires
+,Donut,/e donut,Mange un donut,Emotes avec Accessoires
+,Donut Chocolate,/e donut2,Animation avec accessoire : Donut Chocolate,Emotes avec Accessoires
+,Donut Raspberry,/e donut3,Animation avec accessoire : Donut Raspberry,Emotes avec Accessoires
+,MANGER dessert,/e desert,Animation avec accessoire : MANGER dessert,Emotes avec Accessoires
+,Croissant,/e croissant,Animation avec accessoire : Croissant,Emotes avec Accessoires
+,Xmas Gingerbread HOMME,/e gingerbread,Animation avec accessoire : Xmas Gingerbread HOMME,Emotes avec Accessoires
+,Xmas Candy Cane - Red,/e candycane,Animation avec accessoire : Xmas Candy Cane - Red,Emotes avec Accessoires
+,Xmas Candy Cane - Green,/e candycaneb,Animation avec accessoire : Xmas Candy Cane - Green,Emotes avec Accessoires
+,Xmas Candy Cane - Purple,/e candycanec,Animation avec accessoire : Xmas Candy Cane - Purple,Emotes avec Accessoires
+,Xmas Candy Cane - Yellow,/e candycaned,Animation avec accessoire : Xmas Candy Cane - Yellow,Emotes avec Accessoires
+,Xmas Candy Cane - Blue,/e candycanee,Animation avec accessoire : Xmas Candy Cane - Blue,Emotes avec Accessoires
+,Meat On A Stick,/e meat,Animation avec accessoire : Meat On A Stick,Emotes avec Accessoires
+,Meat On A Fork,/e meat2,Animation avec accessoire : Meat On A Fork,Emotes avec Accessoires
+,Marshmallow Stick - White,/e mallow,Animation avec accessoire : Marshmallow Stick - White,Emotes avec Accessoires
+,Marshmallow Stick - Pink,/e mallow2,Animation avec accessoire : Marshmallow Stick - Pink,Emotes avec Accessoires
+,Marshmallow Stick - Burnt,/e mallow3,Animation avec accessoire : Marshmallow Stick - Burnt,Emotes avec Accessoires
+,Marshmallow On A Fork - White,/e mallow4,Animation avec accessoire : Marshmallow On A Fork - White,Emotes avec Accessoires
+,Marshmallow On A Fork - Pink,/e mallow5,Animation avec accessoire : Marshmallow On A Fork - Pink,Emotes avec Accessoires
+,Marshmallow On A Fork - Burnt,/e mallow6,Animation avec accessoire : Marshmallow On A Fork - Burnt,Emotes avec Accessoires
+,Macaroon,/e macaroon,Animation avec accessoire : Macaroon,Emotes avec Accessoires
+,Xmas Mug - Tea,/e xmasmug,Animation avec accessoire : Xmas Mug - Tea,Emotes avec Accessoires
+,Xmas Mug - CAFÉ,/e xmasmug2,Animation avec accessoire : Xmas Mug - CAFÉ,Emotes avec Accessoires
+,Xmas Mulled Wine,/e xmaswine,Animation avec accessoire : Xmas Mulled Wine,Emotes avec Accessoires
+,Xmas Cocoa,/e cocoa,Animation avec accessoire : Xmas Cocoa,Emotes avec Accessoires
+,Xmas Snowflake Cookie,/e xmassf,Animation avec accessoire : Xmas Snowflake Cookie,Emotes avec Accessoires
+,Xmas Cupcake,/e xmascc,Animation avec accessoire : Xmas Cupcake,Emotes avec Accessoires
+,Xmas Cupcake 2,/e xmascc2,Animation avec accessoire : Xmas Cupcake 2,Emotes avec Accessoires
+,Xmas Ice Cream,/e xmasic,Animation avec accessoire : Xmas Ice Cream,Emotes avec Accessoires
+,Pizza,/e pizzaslice,Mange une part de pizza,Emotes avec Accessoires
+,Pizza Slice - JalapeÃ±o And Peperoni,/e pizzas,Animation avec accessoire : Pizza Slice - JalapeÃ±o And Peperoni,Emotes avec Accessoires
+,Pizza Slice - Tomato And Pesto,/e pizzas2,Animation avec accessoire : Pizza Slice - Tomato And Pesto,Emotes avec Accessoires
+,Pizza Slice - Mushroom,/e pizzas3,Animation avec accessoire : Pizza Slice - Mushroom,Emotes avec Accessoires
+,Pizza Slice - Margherita,/e pizzas4,Animation avec accessoire : Pizza Slice - Margherita,Emotes avec Accessoires
+,Pizza Slice - DOUBLE Peperoni,/e pizzas5,Animation avec accessoire : Pizza Slice - DOUBLE Peperoni,Emotes avec Accessoires
+,MANGER,/e eat,Animation avec accessoire : MANGER,Emotes avec Accessoires
+,Burger,/e burger,Mange un burger,Emotes avec Accessoires
+,Burger - Pose,/e burgerpose,Animation avec accessoire : Burger - Pose,Emotes avec Accessoires
+,Sandwich,/e sandwich,Animation avec accessoire : Sandwich,Emotes avec Accessoires
+,Soda,/e soda,Boit un soda,Emotes avec Accessoires
+,Soda 2 - Sprunk Can,/e soda2,Animation avec accessoire : Soda 2 - Sprunk Can,Emotes avec Accessoires
+,Soda 3 - P's & Q's Cup,/e soda3,Animation avec accessoire : Soda 3 - P's & Q's Cup,Emotes avec Accessoires
+,Soda 4 - Burger Shot Cup,/e soda4,Animation avec accessoire : Soda 4 - Burger Shot Cup,Emotes avec Accessoires
+,Soda 5 - Hercules Power Fuel Cup,/e soda5,Animation avec accessoire : Soda 5 - Hercules Power Fuel Cup,Emotes avec Accessoires
+,Soda 6 - Orang-O-Tang Cup,/e soda6,Animation avec accessoire : Soda 6 - Orang-O-Tang Cup,Emotes avec Accessoires
+,Soda 7- Junk Cup,/e soda7,Animation avec accessoire : Soda 7- Junk Cup,Emotes avec Accessoires
+,Soda 8 - Junk Cup,/e soda8,Animation avec accessoire : Soda 8 - Junk Cup,Emotes avec Accessoires
+,Soda 9 - Orange Flavoured Can,/e soda9,Animation avec accessoire : Soda 9 - Orange Flavoured Can,Emotes avec Accessoires
+,Boba,/e boba,Boit un bubble tea,Emotes avec Accessoires
+,Boba 2,/e boba2,Animation avec accessoire : Boba 2,Emotes avec Accessoires
+,Boba 3,/e boba3,Animation avec accessoire : Boba 3,Emotes avec Accessoires
+,Sip Soda Cup - Junk,/e sipsoda,Animation avec accessoire : Sip Soda Cup - Junk,Emotes avec Accessoires
+,Sip Soda Cup - Sprunk,/e sipsodab,Animation avec accessoire : Sip Soda Cup - Sprunk,Emotes avec Accessoires
+,Sip Soda Cup - Hercules Power Fuel,/e sipsodac,Animation avec accessoire : Sip Soda Cup - Hercules Power Fuel,Emotes avec Accessoires
+,Sip Soda Cup - Orang-O-Tang,/e sipsodad,Animation avec accessoire : Sip Soda Cup - Orang-O-Tang,Emotes avec Accessoires
+,Soda - BÊTE Bitch,/e dbsoda,Animation avec accessoire : Soda - BÊTE Bitch,Emotes avec Accessoires
+,Mojito,/e mojito,Animation avec accessoire : Mojito,Emotes avec Accessoires
+,Frappe,/e frappe,Animation avec accessoire : Frappe,Emotes avec Accessoires
+,Frappe 2,/e frappe2,Animation avec accessoire : Frappe 2,Emotes avec Accessoires
+,Frappe 3,/e frappe3,Animation avec accessoire : Frappe 3,Emotes avec Accessoires
+,Frappe 4,/e frappe4,Animation avec accessoire : Frappe 4,Emotes avec Accessoires
+,Energy BOISSON - Bottle,/e edrink,Animation avec accessoire : Energy BOISSON - Bottle,Emotes avec Accessoires
+,Energy BOISSON - Can,/e edrink2,Animation avec accessoire : Energy BOISSON - Can,Emotes avec Accessoires
+,Energy BOISSON - XXL Can,/e edrink3,Animation avec accessoire : Energy BOISSON - XXL Can,Emotes avec Accessoires
+,Milkshake - Bubblegum,/e mshake,Animation avec accessoire : Milkshake - Bubblegum,Emotes avec Accessoires
+,Milkshake - Cherry,/e mshakeb,Animation avec accessoire : Milkshake - Cherry,Emotes avec Accessoires
+,Milkshake - Chocolate,/e mshakec,Animation avec accessoire : Milkshake - Chocolate,Emotes avec Accessoires
+,Milkshake - CAFÉ,/e mshaked,Animation avec accessoire : Milkshake - CAFÉ,Emotes avec Accessoires
+,Milkshake - DOUBLE Chocolate,/e mshakee,Animation avec accessoire : Milkshake - DOUBLE Chocolate,Emotes avec Accessoires
+,Milkshake - Frappe,/e mshakef,Animation avec accessoire : Milkshake - Frappe,Emotes avec Accessoires
+,Milkshake - Lemon,/e mshakeg,Animation avec accessoire : Milkshake - Lemon,Emotes avec Accessoires
+,Milkshake - Mint,/e mshakeh,Animation avec accessoire : Milkshake - Mint,Emotes avec Accessoires
+,Milkshake - Strawberry,/e mshakei,Animation avec accessoire : Milkshake - Strawberry,Emotes avec Accessoires
+,Milkshake - Raspberry,/e mshakej,Animation avec accessoire : Milkshake - Raspberry,Emotes avec Accessoires
+,Milkshake - Salted,/e mshakek,Animation avec accessoire : Milkshake - Salted,Emotes avec Accessoires
+,Milkshake - Vanilla,/e mshakel,Animation avec accessoire : Milkshake - Vanilla,Emotes avec Accessoires
+,Sip Milkshake - Bubblegum,/e sipshake,Animation avec accessoire : Sip Milkshake - Bubblegum,Emotes avec Accessoires
+,Sip Milkshake - Cherry,/e sipshakeb,Animation avec accessoire : Sip Milkshake - Cherry,Emotes avec Accessoires
+,Sip Milkshake - Chocolate,/e sipshakec,Animation avec accessoire : Sip Milkshake - Chocolate,Emotes avec Accessoires
+,Sip Milkshake - CAFÉ,/e sipshaked,Animation avec accessoire : Sip Milkshake - CAFÉ,Emotes avec Accessoires
+,Sip Milkshake - DOUBLE Chocolate,/e sipshakee,Animation avec accessoire : Sip Milkshake - DOUBLE Chocolate,Emotes avec Accessoires
+,Sip Milkshake - Frappe,/e sipshakef,Animation avec accessoire : Sip Milkshake - Frappe,Emotes avec Accessoires
+,Sip Milkshake - Lemon,/e sipshakeg,Animation avec accessoire : Sip Milkshake - Lemon,Emotes avec Accessoires
+,Sip Milkshake - Mint,/e sipshakeh,Animation avec accessoire : Sip Milkshake - Mint,Emotes avec Accessoires
+,Sip Milkshake - Strawberry,/e sipshakei,Animation avec accessoire : Sip Milkshake - Strawberry,Emotes avec Accessoires
+,Sip Milkshake - Raspberry,/e sipshakej,Animation avec accessoire : Sip Milkshake - Raspberry,Emotes avec Accessoires
+,Sip Milkshake - Salted,/e sipshakek,Animation avec accessoire : Sip Milkshake - Salted,Emotes avec Accessoires
+,Sip Milkshake - Vanilla,/e sipshakel,Animation avec accessoire : Sip Milkshake - Vanilla,Emotes avec Accessoires
+,Soda Middle Finger eCola,/e sodafu,Animation avec accessoire : Soda Middle Finger eCola,Emotes avec Accessoires
+,Soda Middle Finger Sprunk,/e sodafu2,Animation avec accessoire : Soda Middle Finger Sprunk,Emotes avec Accessoires
+,Eau,/e water,Boit de l'eau,Emotes avec Accessoires
+,Ego Bar,/e egobar,Animation avec accessoire : Ego Bar,Emotes avec Accessoires
+,Bonbon,/e candy,Mange un bonbon,Emotes avec Accessoires
+,Sucette,/e lollipop1,Mange une sucette,Emotes avec Accessoires
+,Lollipop Spiral Pink,/e lollipop1b,Animation avec accessoire : Lollipop Spiral Pink,Emotes avec Accessoires
+,Lollipop Spiral Green,/e lollipop1c,Animation avec accessoire : Lollipop Spiral Green,Emotes avec Accessoires
+,Lollipop Spiral Blue,/e lollipop1d,Animation avec accessoire : Lollipop Spiral Blue,Emotes avec Accessoires
+,Lollipop Spiral Yellow,/e lollipop1e,Animation avec accessoire : Lollipop Spiral Yellow,Emotes avec Accessoires
+,Lollipop Spiral Purple,/e lollipop1f,Animation avec accessoire : Lollipop Spiral Purple,Emotes avec Accessoires
+,Lollipop Spin Red,/e lollipop2a,Animation avec accessoire : Lollipop Spin Red,Emotes avec Accessoires
+,Lollipop Spin Yellow And Pink,/e lollipop2b,Animation avec accessoire : Lollipop Spin Yellow And Pink,Emotes avec Accessoires
+,Lollipop Spin Yellow And Green,/e lollipop2c,Animation avec accessoire : Lollipop Spin Yellow And Green,Emotes avec Accessoires
+,Lollipop Spin Yellow And White,/e lollipop2d,Animation avec accessoire : Lollipop Spin Yellow And White,Emotes avec Accessoires
+,Lollipop Spin Pink And White,/e lollipop2e,Animation avec accessoire : Lollipop Spin Pink And White,Emotes avec Accessoires
+,Lollipop Suck,/e lollipop3a,Animation avec accessoire : Lollipop Suck,Emotes avec Accessoires
+,Glace,/e icecreama,Mange une glace,Emotes avec Accessoires
+,Ice cream Chocolate,/e icecreamb,Animation avec accessoire : Ice cream Chocolate,Emotes avec Accessoires
+,Ice cream Lemon,/e icecreamc,Animation avec accessoire : Ice cream Lemon,Emotes avec Accessoires
+,Ice cream Pistachio,/e icecreamd,Animation avec accessoire : Ice cream Pistachio,Emotes avec Accessoires
+,Ice cream Raspberry,/e icecreame,Animation avec accessoire : Ice cream Raspberry,Emotes avec Accessoires
+,Ice cream Stracciatella,/e icecreamf,Animation avec accessoire : Ice cream Stracciatella,Emotes avec Accessoires
+,Ice cream Strawberry,/e icecreamg,Animation avec accessoire : Ice cream Strawberry,Emotes avec Accessoires
+,Ice cream Walnut,/e icecreamh,Animation avec accessoire : Ice cream Walnut,Emotes avec Accessoires
+,Wine,/e wine,Animation avec accessoire : Wine,Emotes avec Accessoires
+,Flute,/e flute,Animation avec accessoire : Flute,Emotes avec Accessoires
+,Champagne,/e champagne,Animation avec accessoire : Champagne,Emotes avec Accessoires
+,CIGARE,/e cigar,Animation avec accessoire : CIGARE,Emotes avec Accessoires
+,CIGARE 2,/e cigar2,Animation avec accessoire : CIGARE 2,Emotes avec Accessoires
+,GUITARE,/e guitar,Animation avec accessoire : GUITARE,Emotes avec Accessoires
+,GUITARE 2,/e guitar2,Animation avec accessoire : GUITARE 2,Emotes avec Accessoires
+,GUITARE 3 - Pink,/e guitar3,Animation avec accessoire : GUITARE 3 - Pink,Emotes avec Accessoires
+,GUITARE 4 - Pink,/e guitar4,Animation avec accessoire : GUITARE 4 - Pink,Emotes avec Accessoires
+,GUITARE - Pride,/e guitar5,Animation avec accessoire : GUITARE - Pride,Emotes avec Accessoires
+,GUITARE - Pride 2,/e guitar6,Animation avec accessoire : GUITARE - Pride 2,Emotes avec Accessoires
+,GUITARE ÉLECTRIQUE,/e guitarelectric,Animation avec accessoire : GUITARE ÉLECTRIQUE,Emotes avec Accessoires
+,GUITARE ÉLECTRIQUE 2,/e guitarelectric2,Animation avec accessoire : GUITARE ÉLECTRIQUE 2,Emotes avec Accessoires
+,GUITARE Case Carry,/e guitarcarry,Animation avec accessoire : GUITARE Case Carry,Emotes avec Accessoires
+,GUITARE Carry Accoustic,/e guitarcarry2,Animation avec accessoire : GUITARE Carry Accoustic,Emotes avec Accessoires
+,GUITARE Carry Accoustic - Pink,/e guitarcarry3,Animation avec accessoire : GUITARE Carry Accoustic - Pink,Emotes avec Accessoires
+,GUITARE Carry Accoustic - Pride,/e guitarcarry4,Animation avec accessoire : GUITARE Carry Accoustic - Pride,Emotes avec Accessoires
+,GUITARE Carry ÉLECTRIQUE,/e guitarcarry5,Animation avec accessoire : GUITARE Carry ÉLECTRIQUE,Emotes avec Accessoires
+,GUITARE Carry ÉLECTRIQUE 2,/e guitarcarry6,Animation avec accessoire : GUITARE Carry ÉLECTRIQUE 2,Emotes avec Accessoires
+,GUITARE Carry ÉLECTRIQUE 3,/e guitarcarry7,Animation avec accessoire : GUITARE Carry ÉLECTRIQUE 3,Emotes avec Accessoires
+,GUITARE Carry ÉLECTRIQUE 4,/e guitarcarry8,Animation avec accessoire : GUITARE Carry ÉLECTRIQUE 4,Emotes avec Accessoires
+,GUITARE Carry ÉLECTRIQUE 5,/e guitarcarry9,Animation avec accessoire : GUITARE Carry ÉLECTRIQUE 5,Emotes avec Accessoires
+,GUITARE S'ASSEOIR And Play,/e guitarsit,Animation avec accessoire : GUITARE S'ASSEOIR And Play,Emotes avec Accessoires
+,GUITARE S'ASSEOIR And Play 2 - Pink,/e guitarsit2,Animation avec accessoire : GUITARE S'ASSEOIR And Play 2 - Pink,Emotes avec Accessoires
+,GUITARE S'ASSEOIR And Play 2 - Pride,/e guitarsit3,Animation avec accessoire : GUITARE S'ASSEOIR And Play 2 - Pride,Emotes avec Accessoires
+,LIVRE,/e book,Animation avec accessoire : LIVRE,Emotes avec Accessoires
+,LIVRE 2,/e bookb,Animation avec accessoire : LIVRE 2,Emotes avec Accessoires
+,LIVRE 3,/e bookc,Animation avec accessoire : LIVRE 3,Emotes avec Accessoires
+,LIVRE 4,/e bookd,Animation avec accessoire : LIVRE 4,Emotes avec Accessoires
+,LIVRE 5,/e booke,Animation avec accessoire : LIVRE 5,Emotes avec Accessoires
+,LIVRE 6,/e bookf,Animation avec accessoire : LIVRE 6,Emotes avec Accessoires
+,Bouquet,/e bouquet,Animation avec accessoire : Bouquet,Emotes avec Accessoires
+,Bouquet 2,/e bouquet2,Animation avec accessoire : Bouquet 2,Emotes avec Accessoires
+,Teddy,/e teddy,Animation avec accessoire : Teddy,Emotes avec Accessoires
+,Doggy,/e doggy,Animation avec accessoire : Doggy,Emotes avec Accessoires
+,Backpack,/e backpack,Animation avec accessoire : Backpack,Emotes avec Accessoires
+,Clipboard,/e clipboard,Animation avec accessoire : Clipboard,Emotes avec Accessoires
+,Map,/e map,Animation avec accessoire : Map,Emotes avec Accessoires
+,Map 2,/e map2,Animation avec accessoire : Map 2,Emotes avec Accessoires
+,MENDIER,/e beg,Animation avec accessoire : MENDIER,Emotes avec Accessoires
+,MENDIER 2,/e beg2,Animation avec accessoire : MENDIER 2,Emotes avec Accessoires
+,MENDIER 3,/e beg3,Animation avec accessoire : MENDIER 3,Emotes avec Accessoires
+,MENDIER 4,/e beg4,Animation avec accessoire : MENDIER 4,Emotes avec Accessoires
+,Newspaper,/e newspaper,Animation avec accessoire : Newspaper,Emotes avec Accessoires
+,Newspaper 2,/e newspaper2,Animation avec accessoire : Newspaper 2,Emotes avec Accessoires
+,Newspaper 3,/e newspaper3,Animation avec accessoire : Newspaper 3,Emotes avec Accessoires
+,Porn Magazine,/e pornmag,Animation avec accessoire : Porn Magazine,Emotes avec Accessoires
+,Porn Magazine 2,/e pornmag2,Animation avec accessoire : Porn Magazine 2,Emotes avec Accessoires
+,Porn Magazine 3,/e pornmag3,Animation avec accessoire : Porn Magazine 3,Emotes avec Accessoires
+,Porn Magazine 4,/e pornmag4,Animation avec accessoire : Porn Magazine 4,Emotes avec Accessoires
+,Porn Magazine 5,/e pornmag5,Animation avec accessoire : Porn Magazine 5,Emotes avec Accessoires
+,Porn Magazine 6,/e pornmag6,Animation avec accessoire : Porn Magazine 6,Emotes avec Accessoires
+,Porn Magazine 7,/e pornmag7,Animation avec accessoire : Porn Magazine 7,Emotes avec Accessoires
+,Make It PLUIE,/e makeitrain,Animation avec accessoire : Make It PLUIE,Emotes avec Accessoires
+,CAMÉRA,/e camera,Animation avec accessoire : CAMÉRA,Emotes avec Accessoires
+,CAMÉRA 2,/e camera2,Animation avec accessoire : CAMÉRA 2,Emotes avec Accessoires
+,CAMÉRA 3,/e camera3,Animation avec accessoire : CAMÉRA 3,Emotes avec Accessoires
+,CAMÉRA 4,/e camera4,Animation avec accessoire : CAMÉRA 4,Emotes avec Accessoires
+,CAMÉRA 5,/e camera5,Animation avec accessoire : CAMÉRA 5,Emotes avec Accessoires
+,CAMÉRA 6 - Carry News CAMÉRA,/e camera6,Animation avec accessoire : CAMÉRA 6 - Carry News CAMÉRA,Emotes avec Accessoires
+,Champagne Spray,/e champagnespray,Animation avec accessoire : Champagne Spray,Emotes avec Accessoires
+,Joint,/e joint,Animation avec accessoire : Joint,Emotes avec Accessoires
+,Cig,/e cig,Animation avec accessoire : Cig,Emotes avec Accessoires
+,Briefcase,/e brief,Animation avec accessoire : Briefcase,Emotes avec Accessoires
+,Briefcase 2,/e brief2,Animation avec accessoire : Briefcase 2,Emotes avec Accessoires
+,Brush Teeth,/e brushteeth,Animation avec accessoire : Brush Teeth,Emotes avec Accessoires
+,Guncase,/e guncase,Animation avec accessoire : Guncase,Emotes avec Accessoires
+,Tablet,/e tablet,Animation avec accessoire : Tablet,Emotes avec Accessoires
+,Tablet 2,/e tablet2,Animation avec accessoire : Tablet 2,Emotes avec Accessoires
+,TÉLÉPHONE Call,/e phonecall,Animation avec accessoire : TÉLÉPHONE Call,Emotes avec Accessoires
+,TÉLÉPHONE Call 2,/e phonecall2,Animation avec accessoire : TÉLÉPHONE Call 2,Emotes avec Accessoires
+,Walkie Talkie,/e wt,Animation avec accessoire : Walkie Talkie,Emotes avec Accessoires
+,Walkie Talkie 2,/e wt2,Animation avec accessoire : Walkie Talkie 2,Emotes avec Accessoires
+,Walkie Talkie 3 GAUCHE,/e wt3,Animation avec accessoire : Walkie Talkie 3 GAUCHE,Emotes avec Accessoires
+,Walkie Talkie 4,/e wt4,Animation avec accessoire : Walkie Talkie 4,Emotes avec Accessoires
+,Walkie Talkie 5,/e wt5,Animation avec accessoire : Walkie Talkie 5,Emotes avec Accessoires
+,NETTOYER,/e clean,Animation avec accessoire : NETTOYER,Emotes avec Accessoires
+,NETTOYER 2,/e clean2,Animation avec accessoire : NETTOYER 2,Emotes avec Accessoires
+,Protest,/e protest,Animation avec accessoire : Protest,Emotes avec Accessoires
+,Protest 2 - Pride,/e protest2,Animation avec accessoire : Protest 2 - Pride,Emotes avec Accessoires
+,Protest 3 - BLM,/e protest3,Animation avec accessoire : Protest 3 - BLM,Emotes avec Accessoires
+,Protest 4 - LSPD,/e protest4,Animation avec accessoire : Protest 4 - LSPD,Emotes avec Accessoires
+,Protest 5 - FIB,/e protest5,Animation avec accessoire : Protest 5 - FIB,Emotes avec Accessoires
+,Protest 6 - IAA,/e protest6,Animation avec accessoire : Protest 6 - IAA,Emotes avec Accessoires
+,Protest 7 - PIA,/e protest7,Animation avec accessoire : Protest 7 - PIA,Emotes avec Accessoires
+,Binoculars,/e binoculars,Animation avec accessoire : Binoculars,Emotes avec Accessoires
+,Binoculars 2,/e binoculars2,Animation avec accessoire : Binoculars 2,Emotes avec Accessoires
+,Tennis Play,/e tennisplay,Animation avec accessoire : Tennis Play,Emotes avec Accessoires
+,Weights,/e weights,Animation avec accessoire : Weights,Emotes avec Accessoires
+,Weights 2,/e weights2,Animation avec accessoire : Weights 2,Emotes avec Accessoires
+,Weights 3 - Pose,/e weights3,Animation avec accessoire : Weights 3 - Pose,Emotes avec Accessoires
+,Weights 4 - Pose,/e weights4,Animation avec accessoire : Weights 4 - Pose,Emotes avec Accessoires
+,Weights 5 - FEMME Pose,/e weights5,Animation avec accessoire : Weights 5 - FEMME Pose,Emotes avec Accessoires
+,Weights 6 - FEMME Pose 2,/e weights6,Animation avec accessoire : Weights 6 - FEMME Pose 2,Emotes avec Accessoires
+,Weights 7 - FEMME Pose 3,/e weights7,Animation avec accessoire : Weights 7 - FEMME Pose 3,Emotes avec Accessoires
+,Weights - Barbell 10KG,/e weightsbarbell,Animation avec accessoire : Weights - Barbell 10KG,Emotes avec Accessoires
+,Weights - Barbell 20KG,/e weightsbarbell2,Animation avec accessoire : Weights - Barbell 20KG,Emotes avec Accessoires
+,Weights - Barbell 30KG,/e weightsbarbell3,Animation avec accessoire : Weights - Barbell 30KG,Emotes avec Accessoires
+,Weights - Barbell 40KG,/e weightsbarbell4,Animation avec accessoire : Weights - Barbell 40KG,Emotes avec Accessoires
+,Weights - Barbell 50KG,/e weightsbarbell5,Animation avec accessoire : Weights - Barbell 50KG,Emotes avec Accessoires
+,Weights - Barbell 60KG,/e weightsbarbell6,Animation avec accessoire : Weights - Barbell 60KG,Emotes avec Accessoires
+,Weights - Barbell 80KG,/e weightsbarbell7,Animation avec accessoire : Weights - Barbell 80KG,Emotes avec Accessoires
+,Weights - Barbell 100KG,/e weightsbarbell8,Animation avec accessoire : Weights - Barbell 100KG,Emotes avec Accessoires
+,Fuel,/e fuel,Animation avec accessoire : Fuel,Emotes avec Accessoires
+,Fuel 2 (Carry),/e fuel2,Animation avec accessoire : Fuel 2 (Carry),Emotes avec Accessoires
+,Hitchhike,/e hitchhike,Animation avec accessoire : Hitchhike,Emotes avec Accessoires
